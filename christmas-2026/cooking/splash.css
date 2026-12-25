@@ -1,0 +1,15 @@
+/* Loading screen: shown by splash.js while the app opens, then faded out. */
+#splash { display: none; }
+.splash #splash { display: block; position: fixed; inset: 0; z-index: 1000; overflow: hidden; touch-action: none; background: #1668C7; }
+.splash-out #splash { opacity: 0; transition: opacity 0.25s; }
+/* a dialog opens above everything, so the first-open tour waits unseen */
+.splash dialog, .splash dialog::backdrop { opacity: 0 !important; pointer-events: none; }
+#splash > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  #splash .sp-m { transform-box: fill-box; transform-origin: center; animation-duration: .5s; animation-fill-mode: both; animation-timing-function: cubic-bezier(.2,.8,.3,1); }
+  #splash .sp-n{transform-origin:50% 8%;animation-name:sp-slip,sp-swing;animation-duration:.36s,.6s;animation-delay:.05s,.62s;animation-fill-mode:both,none}
+  #splash .sp-o{animation-name:sp-slap;animation-duration:.26s;animation-delay:.4s;animation-timing-function:cubic-bezier(.5,0,.8,.5)}
+  @keyframes sp-slip{from{transform:translateY(560px) rotate(16deg)}}
+  @keyframes sp-swing{20%{transform:rotate(4deg)}50%{transform:rotate(-2.5deg)}78%{transform:rotate(1deg)}}
+  @keyframes sp-slap{0%{transform:translateY(-70px) scale(2.3);opacity:0}35%{opacity:1}100%{transform:none}}
+}

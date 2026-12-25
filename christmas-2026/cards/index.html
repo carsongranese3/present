@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; manifest-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Cards">
+  <meta name="theme-color" content="#FFD91F" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#16204A" media="(prefers-color-scheme: dark)">
+  <title>Card Collection</title>
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preload" href="fonts/bowlby-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="splash.css">
+  <script src="splash.js"></script>
+</head>
+<body>
+  <!-- Loading screen: splash.css, splash.js -->
+  <div id="splash" aria-hidden="true"><svg viewBox="0 0 390 844"><defs><pattern id="sp-dots" width="44" height="44" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="6" fill="#E3AE00"/></pattern></defs><path fill="#FFD91F" d="M-800-200h1990v1244H-800z"/><path fill="url(#sp-dots)" d="M-800-200h1990v1244H-800z"/><g transform="translate(58 232) scale(1.5)"><path class="sp-m sp-s sp-x0" d="M0-16L4-5 16-4 7 4 10 16 0 9-10 16-7 4-16-4-4-5Z" fill="#fff" stroke="#1A1446" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(334 214) scale(1.9)"><path class="sp-m sp-s sp-x1" d="M0-16L4-5 16-4 7 4 10 16 0 9-10 16-7 4-16-4-4-5Z" fill="#fff" stroke="#1A1446" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(48 390) scale(1)"><path class="sp-m sp-s sp-x2" d="M0-16L4-5 16-4 7 4 10 16 0 9-10 16-7 4-16-4-4-5Z" fill="#2447E8" stroke="#1A1446" stroke-width="3" stroke-linejoin="round"/></g><g transform="translate(348 372) scale(1.2)"><path class="sp-m sp-s sp-x3" d="M0-16L4-5 16-4 7 4 10 16 0 9-10 16-7 4-16-4-4-5Z" fill="#DE2A12" stroke="#1A1446" stroke-width="3" stroke-linejoin="round"/></g><g transform="rotate(-6 195 420)"><g class="sp-m sp-k"><g transform="translate(74 262) scale(1.05)"><g class="sp-m sp-c"><g transform="translate(20 -78) scale(1.9)"><rect x="1" y="1" width="98" height="138" rx="6" fill="#FFFFFF" stroke="#1A1446" stroke-width="2"/><svg x="7" y="7" width="86" height="126" viewBox="7 7 86 126"><rect width="100" height="140" fill="#DE2A12"/><path d="M50 50L160 50L157.2 74.5ZM50 50L149.1 97.7L136 118.6ZM50 50L118.6 136L97.7 149.1ZM50 50L74.5 157.2L50 160ZM50 50L25.5 157.2L2.3 149.1ZM50 50L-18.6 136L-36 118.6ZM50 50L-49.1 97.7L-57.2 74.5ZM50 50L-60 50L-57.2 25.5ZM50 50L-49.1 2.3L-36 -18.6ZM50 50L-18.6 -36L2.3 -49.1ZM50 50L25.5 -57.2L50 -60ZM50 50L74.5 -57.2L97.7 -49.1ZM50 50L118.6 -36L136 -18.6ZM50 50L149.1 2.3L157.2 25.5Z" fill="#F4502F"/></svg><path d="M50 12L55.9 20.6L64.5 14.9L66.7 25.1L76.9 23.1L74.9 33.3L85.1 35.5L79.4 44.1L88 50L79.4 55.9L85.1 64.5L74.9 66.7L76.9 76.9L66.7 74.9L64.5 85.1L55.9 79.4L50 88L44.1 79.4L35.5 85.1L33.3 74.9L23.1 76.9L25.1 66.7L14.9 64.5L20.6 55.9L12 50L20.6 44.1L14.9 35.5L25.1 33.3L23.1 23.1L33.3 25.1L35.5 14.9L44.1 20.6Z" fill="#FFD91F" stroke="#1A1446" stroke-width="2.5"/><g transform="translate(50 50) rotate(0)"><circle cx="0" cy="0" r="21" fill="#fff" stroke="#1A1446" stroke-width="3.5"/><path d="M-13 -14.7q12.6 14.7 0 29.4M13 -14.7q-12.6 14.7 0 29.4" fill="none" stroke="#DE2A12" stroke-width="2.52" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g><path d="M7 94H93V133H7Z" fill="#FFFFFF"/><path d="M7 94H93" stroke="#1A1446" stroke-width="2"/><rect x="7" y="7" width="86" height="126" fill="none" stroke="#1A1446" stroke-width="2"/></g></g><path d="M9 72H237V350H9Z" fill="#1A1446"/><defs><clipPath id="sp-pkb"><path d="M0 58L16.4 62L32.9 54L49.3 61L65.7 55L82.1 64L98.6 53L115 61L131.4 52L147.9 61L164.3 55L180.7 65L197.1 54L213.6 61L230 58Q235 170.0 228 306L230 340L223.9 333L217.9 340L211.8 333L205.8 340L199.7 333L193.7 340L187.6 333L181.6 340L175.5 333L169.5 340L163.4 333L157.4 340L151.3 333L145.3 340L139.2 333L133.2 340L127.1 333L121.1 340L115 333L108.9 340L102.9 333L96.8 340L90.8 333L84.7 340L78.7 333L72.6 340L66.6 333L60.5 340L54.5 333L48.4 340L42.4 333L36.3 340L30.3 333L24.2 340L18.2 333L12.1 340L6.1 333L0 340L2 306Q-5 170.0 0 58Z"/></clipPath></defs><path d="M0 58L16.4 62L32.9 54L49.3 61L65.7 55L82.1 64L98.6 53L115 61L131.4 52L147.9 61L164.3 55L180.7 65L197.1 54L213.6 61L230 58Q235 170.0 228 306L230 340L223.9 333L217.9 340L211.8 333L205.8 340L199.7 333L193.7 340L187.6 333L181.6 340L175.5 333L169.5 340L163.4 333L157.4 340L151.3 333L145.3 340L139.2 333L133.2 340L127.1 333L121.1 340L115 333L108.9 340L102.9 333L96.8 340L90.8 333L84.7 340L78.7 333L72.6 340L66.6 333L60.5 340L54.5 333L48.4 340L42.4 333L36.3 340L30.3 333L24.2 340L18.2 333L12.1 340L6.1 333L0 340L2 306Q-5 170.0 0 58Z" fill="#DE2A12"/><g clip-path="url(#sp-pkb)"><svg width="230" height="340" viewBox="0 0 230 340"><path d="M115 186L415 186L409.2 244.5ZM115 186L392.2 300.8L364.4 352.7ZM115 186L327.1 398.1L281.7 435.4ZM115 186L229.8 463.2L173.5 480.2ZM115 186L115 486L56.5 480.2ZM115 186L0.2 463.2L-51.7 435.4ZM115 186L-97.1 398.1L-134.4 352.7ZM115 186L-162.2 300.8L-179.2 244.5ZM115 186L-185 186L-179.2 127.5ZM115 186L-162.2 71.2L-134.4 19.3ZM115 186L-97.1 -26.1L-51.7 -63.4ZM115 186L0.2 -91.2L56.5 -108.2ZM115 186L115 -114L173.5 -108.2ZM115 186L229.8 -91.2L281.7 -63.4ZM115 186L327.1 -26.1L364.4 19.3ZM115 186L392.2 71.2L409.2 127.5Z" fill="#F4502F"/><path d="M0 300L230 236V262L0 326Z" fill="#2447E8"/></svg><rect y="308" width="230" height="32" fill="#D5DBEC"/><path d="M8 311v24M15 311v24M22 311v24M29 311v24M36 311v24M43 311v24M50 311v24M57 311v24M64 311v24M71 311v24M78 311v24M85 311v24M92 311v24M99 311v24M106 311v24M113 311v24M120 311v24M127 311v24M134 311v24M141 311v24M148 311v24M155 311v24M162 311v24M169 311v24M176 311v24M183 311v24M190 311v24M197 311v24M204 311v24M211 311v24M218 311v24M225 311v24" stroke="#1A1446" stroke-width="2" opacity=".3"/><path d="M0 308H230" stroke="#1A1446" stroke-width="3"/><path d="M8 66H58L8 190ZM80 62H94L8 272V238Z" fill="#fff" opacity=".28"/></g><path d="M115 84L127.8 105.1L147.1 89.7L152 113.9L175.4 106L171.7 130.4L196.4 131L184.5 152.7L207.6 161.7L189 178L207.6 194.3L184.5 203.3L196.4 225L171.7 225.6L175.4 250L152 242.1L147.1 266.3L127.8 250.9L115 272L102.2 250.9L82.9 266.3L78 242.1L54.6 250L58.3 225.6L33.6 225L45.5 203.3L22.4 194.3L41 178L22.4 161.7L45.5 152.7L33.6 131L58.3 130.4L54.6 106L78 113.9L82.9 89.7L102.2 105.1Z" fill="#FFD91F" stroke="#1A1446" stroke-width="5" stroke-linejoin="round"/><g transform="translate(115 178) rotate(-14)"><circle cx="0" cy="0" r="54" fill="#fff" stroke="#1A1446" stroke-width="3.5"/><path d="M-33.5 -37.8q32.4 37.8 0 75.6M33.5 -37.8q-32.4 37.8 0 75.6" fill="none" stroke="#DE2A12" stroke-width="6.4799999999999995" stroke-linecap="round" stroke-linejoin="round" opacity="1"/></g><path d="M0 58L16.4 62L32.9 54L49.3 61L65.7 55L82.1 64L98.6 53L115 61L131.4 52L147.9 61L164.3 55L180.7 65L197.1 54L213.6 61L230 58Q235 170.0 228 306L230 340L223.9 333L217.9 340L211.8 333L205.8 340L199.7 333L193.7 340L187.6 333L181.6 340L175.5 333L169.5 340L163.4 333L157.4 340L151.3 333L145.3 340L139.2 333L133.2 340L127.1 333L121.1 340L115 333L108.9 340L102.9 333L96.8 340L90.8 333L84.7 340L78.7 333L72.6 340L66.6 333L60.5 340L54.5 333L48.4 340L42.4 333L36.3 340L30.3 333L24.2 340L18.2 333L12.1 340L6.1 333L0 340L2 306Q-5 170.0 0 58Z" fill="none" stroke="#1A1446" stroke-width="5" stroke-linejoin="round"/><g class="sp-m sp-t sp-x4" opacity="0"><path d="M0 0L6.1 7L12.1 0L18.2 7L24.2 0L30.3 7L36.3 0L42.4 7L48.4 0L54.5 7L60.5 0L66.6 7L72.6 0L78.7 7L84.7 0L90.8 7L96.8 0L102.9 7L108.9 0L115 7L121.1 0L127.1 7L133.2 0L139.2 7L145.3 0L151.3 7L157.4 0L163.4 7L169.5 0L175.5 7L181.6 0L187.6 7L193.7 0L199.7 7L205.8 0L211.8 7L217.9 0L223.9 7L230 0L230 58L213.6 61L197.1 54L180.7 65L164.3 55L147.9 61L131.4 52L115 61L98.6 53L82.1 64L65.7 55L49.3 61L32.9 54L16.4 62L0 58Z" fill="#DE2A12" stroke="#1A1446" stroke-width="5" stroke-linejoin="round"/><path d="M3 3L8.9 10L14.8 3L20.7 10L26.6 3L32.5 10L38.4 3L44.3 10L50.2 3L56.1 10L61.9 3L67.8 10L73.7 3L79.6 10L85.5 3L91.4 10L97.3 3L103.2 10L109.1 3L115 10L120.9 3L126.8 10L132.7 3L138.6 10L144.5 3L150.4 10L156.3 3L162.2 10L168.1 3L173.9 10L179.8 3L185.7 10L191.6 3L197.5 10L203.4 3L209.3 10L215.2 3L221.1 10L227 3V34H3Z" fill="#D5DBEC"/><path d="M8 12v20M15 12v20M22 12v20M29 12v20M36 12v20M43 12v20M50 12v20M57 12v20M64 12v20M71 12v20M78 12v20M85 12v20M92 12v20M99 12v20M106 12v20M113 12v20M120 12v20M127 12v20M134 12v20M141 12v20M148 12v20M155 12v20M162 12v20M169 12v20M176 12v20M183 12v20M190 12v20M197 12v20M204 12v20M211 12v20M218 12v20M225 12v20" stroke="#1A1446" stroke-width="2" opacity=".3"/><path d="M2 35H228" stroke="#1A1446" stroke-width="3"/></g></g></g></g><text x="195" y="726" text-anchor="middle" font-family="'Bowlby One',sans-serif" font-size="33" fill="#1A1446">Card Collection</text></svg></div>
+
+  <div id="fatal" class="fatal" role="alert" hidden>
+    <h1>Can't save here</h1>
+    <p>This app can't save data in this browser. Open it from its home-screen icon.</p>
+  </div>
+
+  <!-- Opened in a browser tab: install steps only. The app itself runs from the home screen. -->
+  <section id="install" class="install" hidden>
+    <img src="icon-180.png" alt="" width="96" height="96">
+    <h1>Card Collection</h1>
+    <p>Add it to your home screen, then open it from there.</p>
+    <ol class="steps" id="steps-safari" hidden>
+      <li>In Safari, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow).</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Cards</strong> from your home screen.</li>
+    </ol>
+    <ol class="steps" id="steps-chrome" hidden>
+      <li>In Chrome, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top right, in the address bar.</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Cards</strong> from your home screen.</li>
+    </ol>
+  </section>
+
+  <div id="banners">
+    <div id="cleared" class="banner" role="status" hidden>
+      <p>Your data may have been cleared by the phone.</p>
+      <button type="button" id="cleared-btn">Bring in a saved file</button>
+      <button type="button" data-dismiss aria-label="Dismiss data-cleared notice">Dismiss</button>
+    </div>
+    <div id="save-error" class="banner" role="alert" hidden>
+      <p>Couldn't save. Phone storage may be full; free up some space.</p>
+      <button type="button" data-dismiss aria-label="Dismiss save error">Dismiss</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+  <div id="undo" role="status" hidden>
+    <span id="undo-msg"></span>
+    <button type="button" id="undo-btn">Undo</button>
+  </div>
+
+  <!-- Settings (design/settings.dc.html): one page, every control changes in place. -->
+  <section id="backup" class="settings" hidden>
+    <div class="settings-head">
+      <h1 id="backup-title" tabindex="-1">Settings</h1>
+      <button type="button" id="backup-close" class="set-quiet">Done</button>
+    </div>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#set-look">Look</a>
+      <a href="#set-binders">Binders</a>
+      <a href="#set-gemini">Gemini</a>
+      <a href="#set-data">Your data</a>
+      <a href="#set-tour">Tour</a>
+      <a href="#set-about">About</a>
+    </nav>
+    <div class="settings-body">
+      <h2 id="set-look">Look</h2>
+      <div id="theme-box" class="set-seg" role="group" aria-label="Look"></div>
+
+      <h2 id="set-binders">Binders</h2>
+      <div id="sections-box" class="set-switches"></div>
+
+      <h2 id="set-gemini">Gemini helpers</h2>
+      <div id="ai-box"></div>
+
+      <h2 id="set-data">Your data</h2>
+      <p id="backup-size" class="set-hint"></p>
+      <p id="backup-warning" hidden></p>
+      <p id="persist-warning" hidden>This phone may clear app data when storage is low. Save for a new phone now and then.</p>
+      <div class="row">
+        <button type="button" id="export-btn" class="primary">Save for a new phone</button>
+        <button type="button" id="share-backup-btn" class="primary" hidden>Share the file</button>
+        <button type="button" id="import-btn">Bring in</button>
+      </div>
+      <p id="backup-status" role="status"></p>
+      <h3>Undo a mistake</h3>
+      <p id="snapshot-empty" hidden>Nothing to undo yet.</p>
+      <ul id="snapshot-list" class="snaps"></ul>
+
+      <h2 id="set-tour">Tour</h2>
+      <div class="row"><button type="button" id="tour-again">Show the tour again</button></div>
+
+      <h2 id="set-about">About</h2>
+      <p id="about" class="set-hint"></p>
+      <p id="storage-used" class="set-hint"></p>
+    </div>
+    <input type="file" id="import-input" accept=".json,application/json" hidden>
+  </section>
+
+
+  <dialog id="confirm" aria-labelledby="confirm-msg">
+    <form method="dialog">
+      <p id="confirm-msg"></p>
+      <button value="yes" id="confirm-yes" class="primary"></button>
+      <button value="no" id="confirm-no" autofocus></button>
+    </form>
+  </dialog>
+
+  <script src="shell.js"></script>
+  <script src="cards.js"></script>
+  <script src="ai.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

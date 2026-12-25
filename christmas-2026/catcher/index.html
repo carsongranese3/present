@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; media-src blob:; manifest-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Behind the Plate">
+  <meta name="theme-color" content="#CBA276">
+  <title>Behind the Plate</title>
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="splash.css">
+  <script src="splash.js"></script>
+</head>
+<body>
+  <!-- Loading screen: splash.css, splash.js -->
+  <div id="splash" aria-hidden="true"><svg viewBox="0 0 390 844"><path class="sp-page" d="M-800-200h1990v1244H-800z"/><path class="sp-rule" d="M-800 562h1990M-800 602h1990M-800 642h1990M-800 682h1990"/><path class="sp-ink" d="M195 512L75 392L195 272L315 392Z"/><path class="sp-bag" d="M195 262l10 10-10 10-10-10zM75 382l10 10-10 10-10-10zM315 382l10 10-10 10-10-10zM184 500h22v12l-11 11-11-11z"/><path class="sp-pencil" pathLength="1" d="M200 506L311 396L199 279L82 391L189 503"/><text class="sp-name" x="195" y="636" text-anchor="middle">Behind the Plate</text></svg></div>
+  <!-- A clip's grade, drawn once and used by every mark in the book (training.js) -->
+  <svg class="defs" aria-hidden="true"><defs>
+    <pattern id="g-hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect class="h1" width="4" height="4"/><rect class="h2" width="2.4" height="4"/></pattern>
+    <symbol id="g-good" viewBox="0 0 40 40"><path class="g-good" d="M20 4L36 20L20 36L4 20Z"/></symbol>
+    <symbol id="g-work" viewBox="0 0 40 40"><path class="g-work" d="M20 4C6 4 2 14 4 24S18 38 28 34S40 16 32 8S18 2 12 8"/></symbol>
+    <symbol id="g-none" viewBox="0 0 40 40"><path class="g-none" d="M20 4L36 20L20 36L4 20Z"/></symbol>
+  </defs></svg>
+
+  <div id="fatal" class="fatal" role="alert" hidden>
+    <h1>Can't save here</h1>
+    <p>This app can't save data in this browser. Open it from its home-screen icon.</p>
+  </div>
+
+  <!-- Opened in a browser tab: install steps only. The app itself runs from the home screen. -->
+  <section id="install" class="install" hidden>
+    <img src="icon-180.png" alt="" width="96" height="96">
+    <h1>Behind the Plate</h1>
+    <p>Add it to your home screen, then open it from there.</p>
+    <ol class="steps" id="steps-safari" hidden>
+      <li>In Safari, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top of the screen.</li>
+      <li>Tap <strong>Add to Home Screen</strong> (scroll down if you don't see it), then <strong>Add</strong>.</li>
+      <li>Open <strong>Behind the Plate</strong> from your home screen.</li>
+    </ol>
+    <ol class="steps" id="steps-chrome" hidden>
+      <li>In Chrome, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top of the screen.</li>
+      <li>Tap <strong>Add to Home Screen</strong> (scroll down if you don't see it), then <strong>Add</strong>.</li>
+      <li>Open <strong>Behind the Plate</strong> from your home screen.</li>
+    </ol>
+  </section>
+
+  <div id="banners">
+    <div id="cleared" class="banner" role="status" hidden>
+      <p>Your data may have been cleared by the iPad.</p>
+      <button type="button" id="cleared-btn">Bring in a saved file</button>
+      <button type="button" data-dismiss aria-label="Dismiss data-cleared notice">Dismiss</button>
+    </div>
+    <div id="save-error" class="banner" role="alert" hidden>
+      <p>Couldn't save. The iPad may be full; free up some space.</p>
+      <button type="button" data-dismiss aria-label="Dismiss save error">Dismiss</button>
+    </div>
+  </div>
+
+  <div id="low-space" class="banner" role="status" hidden>
+    <p>The iPad is almost full. Save clips to Files, then delete some here.</p>
+    <button type="button" data-dismiss aria-label="Dismiss space warning">Dismiss</button>
+  </div>
+
+  <nav id="tabs" class="tabs" aria-label="Main" hidden></nav>
+
+  <main id="app"></main>
+
+  <!-- Settings: one page, every control changes in place; the tabs are the way out. -->
+  <section id="backup" class="settings pg" hidden>
+    <h1 id="backup-title" tabindex="-1">Settings</h1>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#set-look">Look</a>
+      <a href="#set-clips">Clips</a>
+      <a href="#set-points">Drill points</a>
+      <a href="#set-gemini">Gemini</a>
+      <a href="#set-data">Your data</a>
+      <a href="#set-tour">Tour</a>
+      <a href="#set-about">About</a>
+    </nav>
+    <div class="settings-body">
+      <h2 id="set-look">Look</h2>
+      <div id="theme-box" class="chips seg" role="group" aria-label="Look"></div>
+      <h3 id="ink-h">Ink color</h3>
+      <div id="ink-box" class="swatches" role="group" aria-labelledby="ink-h"></div>
+
+      <h2 id="set-clips">Clips</h2>
+      <p id="storage-used"></p>
+      <div class="row">
+        <button type="button" id="clips-save">Save clips to Files</button>
+        <button type="button" id="clips-back">Bring clips back</button>
+      </div>
+      <p id="clips-status" role="status"></p>
+
+      <h2 id="set-points" tabindex="-1">Drill points</h2>
+      <p id="points-status" role="status"></p>
+      <div id="points-box"></div>
+
+      <h2 id="set-gemini">Gemini helpers</h2>
+      <div id="ai-box"></div>
+
+      <h2 id="set-data">Your data</h2>
+      <p id="persist-warning" hidden>This iPad may clear app data when storage is low. Save for a new iPad now and then.</p>
+      <div class="row">
+        <button type="button" id="export-btn">Save for a new iPad</button>
+        <button type="button" id="share-backup-btn" class="primary" hidden>Share the file</button>
+        <button type="button" id="import-btn">Bring in</button>
+      </div>
+      <p id="backup-status" role="status"></p>
+      <h3>Undo a mistake</h3>
+      <p id="snapshot-empty" hidden>Nothing to undo yet.</p>
+      <ul id="snapshot-list" class="snaps"></ul>
+
+      <h2 id="set-tour">Tour</h2>
+      <div class="row"><button type="button" id="tour-again">Show the tour again</button></div>
+
+      <h2 id="set-about">About</h2>
+      <p>Video reading: Mediabunny 1.66.8, Mozilla Public License 2.0. Source: github.com/Vanilagy/mediabunny</p>
+    </div>
+    <input type="file" id="clips-input" accept="video/*" multiple hidden>
+    <input type="file" id="import-input" accept=".json,application/json" hidden>
+  </section>
+
+  <dialog id="confirm" aria-labelledby="confirm-msg">
+    <form method="dialog">
+      <p id="confirm-msg"></p>
+      <button value="yes" id="confirm-yes" class="primary"></button>
+      <button value="no" id="confirm-no" autofocus></button>
+    </form>
+  </dialog>
+
+  <script src="art.js"></script>
+  <script src="shell.js"></script>
+  <script src="timing.js"></script>
+  <script src="film.js"></script>
+  <script src="drills.js"></script>
+  <script src="room.js"></script>
+  <script src="atbats.js"></script>
+  <script src="progress.js"></script>
+  <script src="work.js"></script>
+  <script src="training.js"></script>
+  <script src="gemini.js"></script>
+  <script src="ai.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

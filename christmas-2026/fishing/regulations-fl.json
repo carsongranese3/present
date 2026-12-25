@@ -1,0 +1,285 @@
+{
+ "version": 1,
+ "asOf": "2026-12-12",
+ "fwcUrl": "https://myfwc.com/fishing/saltwater/recreational/",
+ "source": "Florida Fish and Wildlife Conservation Commission, myfwc.com. Summary for quick reference only; the FWC page is the rule.",
+ "entries": [
+  {
+   "species": "Redfish",
+   "aliases": [
+    "red drum"
+   ],
+   "zone": "Tampa Bay region (Fred Howard Park to State Road 64); other regions differ",
+   "seasonYear": null,
+   "lines": [
+    "Slot: 18 to 27 in total length.",
+    "Bag: 1 per person, 2 per vessel.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/red-drum/"
+  },
+  {
+   "species": "Speckled trout",
+   "aliases": [
+    "spotted seatrout",
+    "spotted sea trout",
+    "speckled sea trout"
+   ],
+   "zone": "Tampa Bay region (Fred Howard Park to State Road 64); other regions differ",
+   "seasonYear": null,
+   "lines": [
+    "Slot: 15 to 19 in total length. One fish over 19 in may be kept per vessel (per person from shore), counted in the bag.",
+    "Bag: 3 per person.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/spotted-seatrout/"
+  },
+  {
+   "species": "Flounder",
+   "aliases": [
+    "gulf flounder",
+    "southern flounder"
+   ],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Minimum: 14 in total length.",
+    "Bag: 5 per person.",
+    "Closed Oct 15 to Nov 30."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/flounder/"
+  },
+  {
+   "species": "Sheepshead",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Minimum: 12 in total length.",
+    "Bag: 8 per person; vessel limit 50 per trip in March and April.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/sheepshead/"
+  },
+  {
+   "species": "Black drum",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Slot: 14 to 24 in; one fish over 24 in allowed, counted in the bag.",
+    "Bag: 5 per harvester.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/black-drum/"
+  },
+  {
+   "species": "Red snapper",
+   "aliases": [],
+   "zone": "Gulf of America, state and federal waters",
+   "seasonYear": 2026,
+   "lines": [
+    "Minimum: 16 in total length.",
+    "Bag: 2 per person, part of the 10-snapper daily total.",
+    "Sign up for the State Reef Fish Survey before fishing for snapper from a private boat."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/snappers/"
+  },
+  {
+   "species": "Mangrove snapper",
+   "aliases": [
+    "gray snapper",
+    "grey snapper"
+   ],
+   "zone": "State waters (shore to 9 miles)",
+   "seasonYear": null,
+   "lines": [
+    "Minimum: 10 in total length in state waters (12 in federal waters).",
+    "Bag: 5 per person in state waters (10 in federal), part of the 10-snapper daily total.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/snappers/"
+  },
+  {
+   "species": "Spanish mackerel",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Minimum: 12 in fork length.",
+    "Bag: 15 per harvester.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/spanish-mackerel/"
+  },
+  {
+   "species": "King mackerel",
+   "aliases": [],
+   "zone": "Gulf state waters",
+   "seasonYear": null,
+   "lines": [
+    "Minimum: 24 in fork length.",
+    "Bag: 3 per harvester (Gulf state waters).",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/king-mackerel/"
+  },
+  {
+   "species": "Cobia",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Minimum: 36 in fork length.",
+    "Bag: 1 per person or 2 per vessel, whichever is less."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/cobia/"
+  },
+  {
+   "species": "Tarpon",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Catch and release only; no size minimum.",
+    "A tarpon over 40 in must stay in the water. One tarpon tag per person per year is sold only for a state or world record attempt."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/tarpon/"
+  },
+  {
+   "species": "Snook",
+   "aliases": [
+    "common snook"
+   ],
+   "zone": "Tampa Bay region (Fred Howard Park to State Road 64); other regions differ",
+   "seasonYear": null,
+   "lines": [
+    "Slot: 28 to 33 in total length.",
+    "Bag: 1 per person. Snook permit and fishing license required.",
+    "Closed Dec 1 to end of Feb, and May 1 to Aug 31."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/snook/"
+  },
+  {
+   "species": "Grouper",
+   "aliases": [
+    "gag grouper",
+    "black grouper",
+    "red grouper",
+    "scamp",
+    "gag"
+   ],
+   "zone": "Gulf state and federal waters",
+   "seasonYear": 2026,
+   "lines": [
+    "Gulf: no more than 4 grouper per person in total. Sign up for the State Reef Fish Survey (required for grouper).",
+    "Gag: min 24 in total length, 2 per person.",
+    "Black: min 24 in total length, 4 per person.",
+    "Red: min 20 in total length, 2 per person.",
+    "Scamp: min 16 in total length, 4 per person. Other species: see FWC."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/groupers/"
+  },
+  {
+   "species": "Pompano",
+   "aliases": [
+    "florida pompano"
+   ],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Florida pompano: minimum 11 in fork length.",
+    "Bag: 6 per harvester.",
+    "Open year-round."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/permit/"
+  },
+  {
+   "species": "Triggerfish",
+   "aliases": [
+    "gray triggerfish",
+    "grey triggerfish"
+   ],
+   "zone": "Gulf state waters",
+   "seasonYear": 2026,
+   "lines": [
+    "Gulf: minimum 15 in fork length.",
+    "Bag: 1 per person."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/triggerfish/"
+  },
+  {
+   "species": "Amberjack",
+   "aliases": [
+    "greater amberjack"
+   ],
+   "zone": "Gulf state and federal waters",
+   "seasonYear": 2026,
+   "lines": [
+    "Greater amberjack, Gulf: minimum 34 in fork length; bag 1 per person.",
+    "Lesser amberjack and banded rudderfish: 14 to 22 in fork length, 5 per person combined."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/amberjack/"
+  },
+  {
+   "species": "Jack crevalle",
+   "aliases": [
+    "crevalle jack"
+   ],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "No size limit and no species-specific bag limit (FWC lists it as an unregulated species).",
+    "Default limit: 2 fish or 100 lb per person per day, whichever is more."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/unregulated/"
+  },
+  {
+   "species": "Whiting",
+   "aliases": [
+    "gulf kingfish"
+   ],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "No size limit and no species-specific bag limit (FWC lists Gulf kingfish, whiting, as an unregulated species).",
+    "Default limit: 2 fish or 100 lb per person per day, whichever is more."
+   ],
+   "url": "https://myfwc.com/fishing/saltwater/recreational/unregulated/"
+  },
+  {
+   "species": "Alligator gar",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "No harvest without a permit. Release it right away."
+   ],
+   "url": "https://myfwc.com/fishing/freshwater/regulations/general/"
+  },
+  {
+   "species": "Grass carp",
+   "aliases": [],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Illegal to possess without a permit. Release it right away."
+   ],
+   "url": "https://myfwc.com/fishing/freshwater/regulations/general/"
+  },
+  {
+   "species": "Sturgeon",
+   "aliases": [
+    "gulf sturgeon",
+    "atlantic sturgeon",
+    "shortnose sturgeon"
+   ],
+   "zone": null,
+   "seasonYear": null,
+   "lines": [
+    "Protected: no harvest. Release it alive right away."
+   ],
+   "url": "https://myfwc.com/fishing/freshwater/regulations/general/"
+  }
+ ]
+}

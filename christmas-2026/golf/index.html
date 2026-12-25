@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data:; manifest-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Shot by Shot">
+  <meta name="theme-color" content="#CFE5EA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1A3453" media="(prefers-color-scheme: dark)">
+  <title>Shot by Shot</title>
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preload" href="fonts/londrina-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="splash.css">
+  <script src="splash.js"></script>
+</head>
+<body>
+  <!-- Loading screen: splash.css, splash.js -->
+  <div id="splash" aria-hidden="true"><svg viewBox="0 0 390 844"><path fill="#7F9BAD" d="M-800-200h1990v1244H-800z"/><text x="195" y="196" text-anchor="middle" font-family="'Londrina Solid',sans-serif" font-weight="900" font-size="64" fill="#10233B">Shot by Shot</text><g transform="translate(-216 176) scale(1.55)"><circle class="sp-m sp-sun" cx="334" cy="170" r="44" fill="#F6E4BC"/><g class="sp-m sp-l sp-x0"><path d="M-600 226H-10C80 214,190 232,290 214S380 220,480 214H1100V800H-600Z" fill="none" stroke="#050F1E" stroke-opacity=".22" stroke-width="7"/><path d="M-600 226H-10C80 214,190 232,290 214S380 220,480 214H1100V800H-600Z" fill="#DD9560" fill-rule="evenodd" stroke="#6F93AE" stroke-width="1.2"/></g><g class="sp-m sp-l sp-x1"><path d="M-600 256H-10C130 246,260 222,480 262H1100V800H-600Z" fill="none" stroke="#050F1E" stroke-opacity=".22" stroke-width="7"/><path d="M-600 256H-10C130 246,260 222,480 262H1100V800H-600Z" fill="#346080" fill-rule="evenodd" stroke="#6F93AE" stroke-width="1.2"/></g><g class="sp-m sp-l sp-x2"><path d="M-600 292H-10C160 262,300 252,480 286H1100V800H-600Z" fill="none" stroke="#050F1E" stroke-opacity=".22" stroke-width="7"/><path d="M-600 292H-10C160 262,300 252,480 286H1100V800H-600Z" fill="#2F6577" fill-rule="evenodd" stroke="#6F93AE" stroke-width="1.2"/><ellipse cx="292" cy="290" rx="66" ry="17" fill="#8CC4B4"/><ellipse cx="262" cy="289" rx="11" ry="4" fill="#10233B"/></g><g class="sp-m sp-fl"><path d="M262 288V104" stroke="#F0DFBE" stroke-width="7" stroke-linecap="round"/><path d="M265 102L335 124L265 148Z" fill="#E4644A"/></g><circle class="sp-m sp-bl" cx="262" cy="284" r="6.500" fill="#fff" opacity="0"/></g></svg></div>
+
+  <div id="fatal" class="fatal" role="alert" hidden>
+    <h1>Can't save here</h1>
+    <p>This app can't save data in this browser. Open it from its home-screen icon.</p>
+  </div>
+
+  <!-- Opened in a browser tab: install steps only. The app itself runs from the home screen. -->
+  <section id="install" class="install" hidden>
+    <img src="icon-180.png" alt="" width="96" height="96">
+    <h1>Shot by Shot</h1>
+    <p>Add it to your home screen, then open it from there.</p>
+    <ol class="steps" id="steps-safari" hidden>
+      <li>In Safari, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow).</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Shot by Shot</strong> from your home screen.</li>
+    </ol>
+    <ol class="steps" id="steps-chrome" hidden>
+      <li>In Chrome, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top right, in the address bar.</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Shot by Shot</strong> from your home screen.</li>
+    </ol>
+  </section>
+
+  <div id="banners">
+    <div id="cleared" class="banner" role="status" hidden>
+      <p>Your data may have been cleared by the phone.</p>
+      <button type="button" id="cleared-btn">Bring in a saved file</button>
+      <button type="button" data-dismiss aria-label="Dismiss data-cleared notice">Dismiss</button>
+    </div>
+    <div id="save-error" class="banner" role="alert" hidden>
+      <p>Couldn't save. Phone storage may be full; free up some space.</p>
+      <button type="button" data-dismiss aria-label="Dismiss save error">Dismiss</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+
+  <!-- Settings (design/settings.dc.html): one page, every control changes in place. -->
+  <section id="backup" class="settings" hidden>
+    <div class="settings-head">
+      <h1 id="backup-title" tabindex="-1">Settings</h1>
+      <button type="button" id="backup-close" class="set-quiet">Done</button>
+    </div>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#set-look">Look</a>
+      <a href="#set-golf">Golf</a>
+      <a href="#set-gemini">Gemini</a>
+      <a href="#set-data">Your data</a>
+      <a href="#set-tour">Tour</a>
+      <a href="#set-about">About</a>
+    </nav>
+    <div class="settings-body">
+      <h2 id="set-look">Look</h2>
+      <div id="theme-box" class="set-seg" role="group" aria-label="Look"></div>
+
+      <h2 id="set-golf">What I track</h2>
+      <div id="track" class="set-switches">
+        <label class="switch"><input type="checkbox" role="switch" id="track-putts"> Putts</label>
+        <label class="switch"><input type="checkbox" role="switch" id="track-fairways"> Fairway hit</label>
+        <label class="switch"><input type="checkbox" role="switch" id="track-gps"> GPS shots and distances</label>
+      </div>
+      <p id="track-status" role="status"></p>
+      <div class="row"><button type="button" id="clubs-btn">My clubs</button></div>
+
+      <h2 id="set-gemini">Gemini helpers</h2>
+      <div id="ai-box"></div>
+
+      <h2 id="set-data">Your data</h2>
+
+      <p id="persist-warning" hidden>This phone may clear app data when storage is low. Save for a new phone now and then.</p>
+      <div class="row">
+        <button type="button" id="export-btn" class="primary">Save for a new phone</button>
+        <button type="button" id="share-backup-btn" class="primary" hidden>Share the file</button>
+        <button type="button" id="import-btn">Bring in</button>
+      </div>
+      <p id="backup-status" role="status"></p>
+      <h3>Undo a mistake</h3>
+      <p id="snapshot-empty" hidden>Nothing to undo yet.</p>
+      <ul id="snapshot-list" class="snaps"></ul>
+
+      <h2 id="set-tour">Tour</h2>
+      <div class="row"><button type="button" id="tour-again">Show the tour again</button></div>
+
+      <h2 id="set-about">About</h2>
+      <p>Course data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, under the Open Database License.</p>
+      <p id="storage-used" class="set-hint"></p>
+    </div>
+    <input type="file" id="import-input" accept=".json,application/json" hidden>
+  </section>
+
+
+  <dialog id="confirm" aria-labelledby="confirm-msg">
+    <form method="dialog">
+      <p id="confirm-msg"></p>
+      <button value="yes" id="confirm-yes" class="primary"></button>
+      <button value="no" id="confirm-no" autofocus></button>
+    </form>
+  </dialog>
+
+  <script src="shell.js"></script>
+  <script src="gemini.js"></script>
+  <script src="scan.js"></script>
+  <script src="golf.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

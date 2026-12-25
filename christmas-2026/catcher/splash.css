@@ -1,0 +1,19 @@
+/* Loading screen: shown by splash.js while the app opens, then faded out. A pencil runs the bases, then writes the name. */
+#splash { display: none; }
+.splash #splash { display: block; position: fixed; inset: 0; z-index: 1000; overflow: hidden; touch-action: none; background: var(--paper); }
+.splash-out #splash { opacity: 0; transition: opacity 0.25s; }
+/* a dialog opens above everything, so the first-open tour waits unseen */
+.splash dialog, .splash dialog::backdrop { opacity: 0 !important; pointer-events: none; }
+#splash > svg { display: block; width: 100%; height: 100%; overflow: visible; fill: none; stroke: none; }
+.sp-page { fill: var(--paper); }
+.sp-rule { stroke: var(--line); stroke-width: 1; }
+.sp-ink { stroke: var(--ink); stroke-width: 2.5; }
+.sp-bag { fill: var(--box); stroke: var(--ink); stroke-width: 2.5; }
+.sp-pencil { stroke: var(--lead); stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; }
+.sp-name { font: 400 58px "League Gothic", sans-serif; fill: var(--ink); }
+@media (prefers-reduced-motion: no-preference) {
+  .sp-pencil { animation: sp-run .75s cubic-bezier(.5,.1,.4,1) .1s both; }
+  .sp-name { animation: sp-write .3s ease-out .75s both; }
+  @keyframes sp-run { 0% { stroke-dashoffset: 1; opacity: 0; } 1% { opacity: 1; } 100% { stroke-dashoffset: 0; } }
+  @keyframes sp-write { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
+}

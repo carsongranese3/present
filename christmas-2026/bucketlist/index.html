@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; font-src 'self'; style-src 'self'; img-src 'self' blob: data:; worker-src 'self'; manifest-src 'self'; connect-src 'self' https://generativelanguage.googleapis.com https://tiles.openfreemap.org https://nominatim.openstreetmap.org; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Bucket List">
+  <meta name="theme-color" content="#0C5560" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1930" media="(prefers-color-scheme: dark)">
+  <title>Bucket List</title>
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="map.css">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="splash.css">
+  <script src="splash.js"></script>
+</head>
+<body>
+  <!-- Loading screen: splash.css, splash.js -->
+  <div id="splash" aria-hidden="true"><div class="sp-slot"><div class="sp-mesh"></div><img src="art/card.svg" alt="" width="288" height="166"><i></i></div><p>Bucket List</p></div>
+
+  <div id="fatal" class="fatal" role="alert" hidden>
+    <h1>Can't save here</h1>
+    <p>This app can't save data in this browser. Open it from its home-screen icon.</p>
+  </div>
+
+  <!-- Opened in a browser tab: install steps only. The app itself runs from the home screen. -->
+  <section id="install" class="install" hidden>
+    <img src="icon-180.png" alt="" width="96" height="96">
+    <h1>Bucket List</h1>
+    <p>Add it to your home screen, then open it from there.</p>
+    <ol class="steps" id="steps-safari" hidden>
+      <li>In Safari, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow).</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Bucket List</strong> from your home screen.</li>
+    </ol>
+    <ol class="steps" id="steps-chrome" hidden>
+      <li>In Chrome, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top right, in the address bar.</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Bucket List</strong> from your home screen.</li>
+    </ol>
+  </section>
+
+  <div id="banners">
+    <div id="cleared" class="banner" role="status" hidden>
+      <p>Your data may have been cleared by the phone.</p>
+      <button type="button" id="cleared-btn">Bring in a saved file</button>
+      <button type="button" data-dismiss aria-label="Dismiss data-cleared notice">Dismiss</button>
+    </div>
+    <div id="save-error" class="banner" role="alert" hidden>
+      <p>Couldn't save. Phone storage may be full; free up some space.</p>
+      <button type="button" data-dismiss aria-label="Dismiss save error">Dismiss</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+  <p id="say" class="sr-only" role="status"></p>
+
+  <!-- Settings: one page, every control changes in place. The tab bar is the way out, so Done stays hidden. -->
+  <section id="backup" class="settings" hidden>
+    <div class="settings-head">
+      <h1 id="backup-title" tabindex="-1">Settings</h1>
+      <button type="button" id="backup-close" class="set-quiet" hidden>Done</button>
+    </div>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#set-look">Look</a>
+      <a href="#set-gemini">Gemini</a>
+      <a href="#set-data">Your data</a>
+      <a href="#set-tour">Tour</a>
+      <a href="#set-about">About</a>
+    </nav>
+    <div class="settings-body">
+      <h2 id="set-look">Look</h2>
+      <div id="theme-box"></div>
+
+      <h2 id="set-gemini">Gemini</h2>
+      <div id="ai-box"></div>
+
+      <h2 id="set-data">Your data</h2>
+      <p id="photo-size" class="small"></p>
+      <p id="size-warning" class="error" role="status" hidden></p>
+      <p id="persist-warning" hidden>This phone may clear app data when storage is low. Save for a new phone now and then.</p>
+      <div class="row">
+        <button type="button" id="export-btn" class="primary">Save for a new phone</button>
+        <button type="button" id="share-backup-btn" class="primary" hidden>Share the file</button>
+        <button type="button" id="import-btn">Bring in</button>
+      </div>
+      <p id="backup-status" role="status"></p>
+      <h3>Undo a mistake</h3>
+      <p id="snapshot-empty" hidden>Nothing to undo yet.</p>
+      <ul id="snapshot-list" class="snaps"></ul>
+
+      <h2 id="set-tour">Tour</h2>
+      <div class="row"><button type="button" id="tour-again">Show the tour again</button></div>
+
+      <h2 id="set-about">About</h2>
+      <p id="storage-used" class="set-hint"></p>
+      <p class="set-hint">Map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a>, data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>. Drawn with MapLibre GL JS (BSD-3-Clause). Putting something on the map, or looking up a city, sends its name or address, with its city, to OpenStreetMap. The map background loads from OpenFreeMap for the area you're looking at. Places: Wikidata (CC0).</p>
+    </div>
+    <input type="file" id="import-input" accept=".json,application/json" hidden>
+  </section>
+
+  <dialog id="confirm" aria-labelledby="confirm-msg">
+    <form method="dialog">
+      <p id="confirm-msg"></p>
+      <button value="yes" id="confirm-yes" class="primary"></button>
+      <button value="no" id="confirm-no" autofocus></button>
+    </form>
+  </dialog>
+
+  <script src="shell.js"></script>
+  <script src="gemini.js"></script>
+  <script src="bucket.js"></script>
+  <script src="ai.js"></script>
+  <script src="ui.js"></script>
+  <script src="art.js"></script>
+  <script src="vendor/maplibre-gl-csp.js"></script>
+  <script src="map.js"></script>
+  <script src="add.js"></script>
+  <script src="trips.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

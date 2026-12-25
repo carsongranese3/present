@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob: data:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://tiles.openfreemap.org https://nominatim.openstreetmap.org https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sushi">
+  <meta name="theme-color" content="#17352f" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#122e28" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Sushi Passport</title>
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="map.css">
+  <link rel="preload" href="fonts/sofia.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preload" href="fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="splash.css">
+  <script src="splash.js"></script>
+</head>
+<body>
+  <!-- Loading screen: splash.css, splash.js -->
+  <div id="splash" aria-hidden="true"><svg viewBox="0 0 390 844"><defs><pattern id="sp-wv" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0h3v1H0z" fill="#000" opacity=".13"/><path d="M0 0h1v3H0z" fill="#fff" opacity=".07"/></pattern><clipPath id="sp-fish"><path d="M112 268C122 210 176 164 262 160C330 157 380 176 410 208C414 232 408 252 398 268C372 246 330 236 270 238C206 240 156 254 126 284C116 284 110 278 112 268Z"/></clipPath></defs><path fill="#17352f" d="M-800-200h1990v1244H-800z"/><path fill="url(#sp-wv)" d="M-800-200h1990v1244H-800z"/><rect x="20" y="20" width="350" height="804" rx="26" fill="none" stroke="#dcc07f" stroke-width="2" opacity=".55"/><g class="sp-m sp-em"><g transform="translate(29 226) scale(.65)"><g fill="#dcc07f"><ellipse class="sp-gr sp-x0" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(0.00 256 256)"/><ellipse class="sp-gr sp-x1" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(11.25 256 256)"/><ellipse class="sp-gr sp-x2" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(22.50 256 256)"/><ellipse class="sp-gr sp-x3" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(33.75 256 256)"/><ellipse class="sp-gr sp-x4" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(45.00 256 256)"/><ellipse class="sp-gr sp-x5" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(56.25 256 256)"/><ellipse class="sp-gr sp-x6" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(67.50 256 256)"/><ellipse class="sp-gr sp-x7" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(78.75 256 256)"/><ellipse class="sp-gr sp-x8" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(90.00 256 256)"/><ellipse class="sp-gr sp-x9" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(101.25 256 256)"/><ellipse class="sp-gr sp-x10" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(112.50 256 256)"/><ellipse class="sp-gr sp-x11" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(123.75 256 256)"/><ellipse class="sp-gr sp-x12" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(135.00 256 256)"/><ellipse class="sp-gr sp-x13" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(146.25 256 256)"/><ellipse class="sp-gr sp-x14" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(157.50 256 256)"/><ellipse class="sp-gr sp-x15" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(168.75 256 256)"/><ellipse class="sp-gr sp-x16" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(180.00 256 256)"/><ellipse class="sp-gr sp-x17" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(191.25 256 256)"/><ellipse class="sp-gr sp-x18" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(202.50 256 256)"/><ellipse class="sp-gr sp-x19" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(213.75 256 256)"/><ellipse class="sp-gr sp-x20" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(225.00 256 256)"/><ellipse class="sp-gr sp-x21" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(236.25 256 256)"/><ellipse class="sp-gr sp-x22" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(247.50 256 256)"/><ellipse class="sp-gr sp-x23" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(258.75 256 256)"/><ellipse class="sp-gr sp-x24" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(270.00 256 256)"/><ellipse class="sp-gr sp-x25" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(281.25 256 256)"/><ellipse class="sp-gr sp-x26" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(292.50 256 256)"/><ellipse class="sp-gr sp-x27" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(303.75 256 256)"/><ellipse class="sp-gr sp-x28" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(315.00 256 256)"/><ellipse class="sp-gr sp-x29" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(326.25 256 256)"/><ellipse class="sp-gr sp-x30" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(337.50 256 256)"/><ellipse class="sp-gr sp-x31" cx="256" cy="50" rx="9.5" ry="23" transform="rotate(348.75 256 256)"/></g><circle class="sp-m sp-rg" cx="256" cy="256" r="172" fill="#1f473e" stroke="#dcc07f" stroke-width="9"/><g class="sp-m sp-ng"><g transform="translate(20 9) scale(.93)"><path d="M134 268C126 318 140 362 178 366C230 371 292 371 340 366C376 362 392 312 390 258C330 226 190 232 134 268Z" fill="#f7f0e4" stroke="#122a25" stroke-width="9" stroke-linejoin="round"/><g fill="#cbb892"><ellipse cx="176" cy="312" rx="11" ry="5.5" transform="rotate(-20 176 312)"/><ellipse cx="214" cy="326" rx="11" ry="5.5" transform="rotate(12 214 326)"/><ellipse cx="258" cy="318" rx="11" ry="5.5" transform="rotate(-30 258 318)"/><ellipse cx="300" cy="328" rx="11" ry="5.5" transform="rotate(8 300 328)"/><ellipse cx="338" cy="308" rx="11" ry="5.5" transform="rotate(-18 338 308)"/><ellipse cx="196" cy="344" rx="11" ry="5.5" transform="rotate(24 196 344)"/><ellipse cx="240" cy="349" rx="11" ry="5.5" transform="rotate(-8 240 349)"/><ellipse cx="284" cy="350" rx="11" ry="5.5" transform="rotate(20 284 350)"/><ellipse cx="322" cy="342" rx="11" ry="5.5" transform="rotate(-26 322 342)"/></g><path d="M112 268C122 210 176 164 262 160C330 157 380 176 410 208C414 232 408 252 398 268C372 246 330 236 270 238C206 240 156 254 126 284C116 284 110 278 112 268Z" fill="#d8674a"/><path clip-path="url(#sp-fish)" d="M176 190C200 206 206 226 196 250M226 170C252 190 258 214 248 238M280 162C308 182 314 208 306 238M334 168C360 188 366 214 358 246" fill="none" stroke="#f7e9dc" stroke-width="13" stroke-linecap="round"/><path d="M112 268C122 210 176 164 262 160C330 157 380 176 410 208C414 232 408 252 398 268C372 246 330 236 270 238C206 240 156 254 126 284C116 284 110 278 112 268Z" fill="none" stroke="#122a25" stroke-width="9" stroke-linejoin="round"/></g></g></g></g><text x="195" y="640" text-anchor="middle" font-family="Besley,serif" font-weight="600" font-size="40" fill="#dcc07f">Sushi Passport</text></svg></div>
+
+  <div id="fatal" class="fatal" role="alert" hidden>
+    <h1>Can't save here</h1>
+    <p>This app can't save data in this browser. Open it from its home-screen icon.</p>
+  </div>
+
+  <!-- Opened in a browser tab: install steps only. The app itself runs from the home screen. -->
+  <section id="install" class="install" hidden>
+    <img src="icon-180.png" alt="" width="96" height="96">
+    <h1>Sushi Passport</h1>
+    <p>Add it to your home screen, then open it from there.</p>
+    <ol class="steps" id="steps-safari" hidden>
+      <li>In Safari, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow).</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Sushi</strong> from your home screen.</li>
+    </ol>
+    <ol class="steps" id="steps-chrome" hidden>
+      <li>In Chrome, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top right, in the address bar.</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>Sushi</strong> from your home screen.</li>
+    </ol>
+  </section>
+
+  <div id="banners">
+    <div id="cleared" class="banner" role="status" hidden>
+      <p>Your data may have been cleared by the phone.</p>
+      <button type="button" id="cleared-btn">Bring in a saved file</button>
+      <button type="button" data-dismiss aria-label="Dismiss data-cleared notice">Dismiss</button>
+    </div>
+    <div id="save-error" class="banner" role="alert" hidden>
+      <p>Couldn't save. Phone storage may be full; free up some space.</p>
+      <button type="button" data-dismiss aria-label="Dismiss save error">Dismiss</button>
+    </div>
+  </div>
+
+  <main id="app"></main>
+
+  <!-- Settings (design/settings.dc.html): one page, every control changes in place. -->
+  <section id="backup" class="settings" hidden>
+    <div class="settings-head">
+      <h1 id="backup-title" tabindex="-1">Settings</h1>
+      <button type="button" id="backup-close" class="set-quiet">Done</button>
+    </div>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#set-look">Look</a>
+      <a href="#set-hidden">Hidden</a>
+      <a href="#set-gemini">Gemini</a>
+      <a href="#set-data">Your data</a>
+      <a href="#set-tour">Tour</a>
+      <a href="#set-about">About</a>
+    </nav>
+    <div class="settings-body">
+      <h2 id="set-look">Look</h2>
+      <div id="theme-box" class="row" role="group" aria-label="Look"></div>
+
+      <h2 id="set-hidden" tabindex="-1">Hidden places</h2>
+      <p id="hidden-none">None</p>
+      <ul id="hidden-list" class="snaps"></ul>
+      <p id="hidden-status" role="status" class="sr"></p>
+
+      <h2 id="set-gemini">Gemini helpers</h2>
+      <div id="ai-box"></div>
+
+      <h2 id="set-data">Your data</h2>
+      <p id="backup-size" class="set-hint"></p>
+      <p id="backup-warning" class="error" hidden></p>
+      <p id="persist-warning" hidden>This phone may clear app data when storage is low. Save for a new phone now and then.</p>
+      <div class="row">
+        <button type="button" id="export-btn" class="primary">Save for a new phone</button>
+        <button type="button" id="share-backup-btn" class="primary" hidden>Share the file</button>
+        <button type="button" id="import-btn">Bring in</button>
+      </div>
+      <p id="backup-status" role="status"></p>
+      <h3>Undo a mistake</h3>
+      <p id="snapshot-empty" hidden>Nothing to undo yet.</p>
+      <ul id="snapshot-list" class="snaps"></ul>
+
+      <h2 id="set-tour">Tour</h2>
+      <div class="row"><button type="button" id="tour-again">Show the tour again</button></div>
+
+      <h2 id="set-about">About</h2>
+      <p id="about" class="set-hint"></p>
+      <p id="storage-used" class="set-hint"></p>
+      <p id="list-credit" class="set-hint"></p>
+      <p class="set-hint">Map: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer">OpenFreeMap</a> <a href="https://www.openmaptiles.org/" target="_blank" rel="noopener noreferrer">© OpenMapTiles</a>, data from <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>. Drawn with MapLibre GL JS (BSD-3-Clause). Look up address sends the address to OpenStreetMap.</p>
+    </div>
+    <input type="file" id="import-input" accept=".json,application/json" hidden>
+  </section>
+
+  <dialog id="confirm" aria-labelledby="confirm-msg">
+    <form method="dialog">
+      <p id="confirm-msg"></p>
+      <button value="yes" id="confirm-yes" class="primary"></button>
+      <button value="no" id="confirm-no" autofocus></button>
+    </form>
+  </dialog>
+
+  <script src="vendor/maplibre-gl-csp.js"></script>
+  <script src="map.js"></script>
+  <script src="shell.js"></script>
+  <script src="art.js"></script>
+  <script src="catalog.js"></script>
+  <script src="sushi.js"></script>
+  <script src="stamps.js"></script>
+  <script src="gemini.js"></script>
+  <script src="ai.js"></script>
+  <script src="places.js"></script>
+  <script src="extras.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

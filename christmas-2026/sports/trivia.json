@@ -1,0 +1,4212 @@
+{
+"asOf": "2026-12-15",
+"topics": [
+{
+"key": "general",
+"label": "General"
+},
+{
+"key": "nfl",
+"label": "NFL"
+},
+{
+"key": "cfb",
+"label": "College Football"
+},
+{
+"key": "nba",
+"label": "NBA"
+},
+{
+"key": "mlb",
+"label": "MLB"
+},
+{
+"key": "nhl",
+"label": "NHL"
+},
+{
+"key": "mcbb",
+"label": "College Basketball"
+},
+{
+"key": "cbase",
+"label": "College Baseball"
+}
+],
+"questions": [
+{
+"id": "general-001",
+"topic": "general",
+"q": "How many players does each team have on the field in American football?",
+"choices": [
+"10",
+"11",
+"12",
+"9"
+],
+"answer": 1,
+"why": "Each side lines up 11 players."
+},
+{
+"id": "general-002",
+"topic": "general",
+"q": "How many players does each team have on the court in basketball?",
+"choices": [
+"6",
+"4",
+"5",
+"7"
+],
+"answer": 2,
+"why": "Basketball is five on five."
+},
+{
+"id": "general-003",
+"topic": "general",
+"q": "How many players does a baseball team have in the field on defense?",
+"choices": [
+"10",
+"8",
+"11",
+"9"
+],
+"answer": 3,
+"why": "Nine fielders, including the pitcher and catcher."
+},
+{
+"id": "general-004",
+"topic": "general",
+"q": "At full strength, how many skaters (not counting the goalie) does a hockey team have on the ice?",
+"choices": [
+"5",
+"6",
+"4",
+"3"
+],
+"answer": 0,
+"why": "Five skaters plus a goalie."
+},
+{
+"id": "general-005",
+"topic": "general",
+"q": "How many players does a soccer team have on the field?",
+"choices": [
+"10",
+"11",
+"9",
+"12"
+],
+"answer": 1,
+"why": "Ten field players and a goalkeeper."
+},
+{
+"id": "general-006",
+"topic": "general",
+"q": "How many points is a touchdown worth, before the try after it?",
+"choices": [
+"7",
+"5",
+"6",
+"3"
+],
+"answer": 2,
+"why": "A touchdown is 6; the kick or two-point try comes after."
+},
+{
+"id": "general-007",
+"topic": "general",
+"q": "How many points is a field goal worth in football?",
+"choices": [
+"2",
+"1",
+"4",
+"3"
+],
+"answer": 3,
+"why": "A field goal is worth 3 points."
+},
+{
+"id": "general-008",
+"topic": "general",
+"q": "How many points does a defense score for a safety?",
+"choices": [
+"2",
+"1",
+"3",
+"6"
+],
+"answer": 0,
+"why": "A safety is worth 2 points."
+},
+{
+"id": "general-009",
+"topic": "general",
+"q": "How many innings are in a regulation MLB game?",
+"choices": [
+"7",
+"9",
+"8",
+"10"
+],
+"answer": 1,
+"why": "Nine innings, unless it goes to extras."
+},
+{
+"id": "general-010",
+"topic": "general",
+"q": "How many periods are in a regulation NHL game?",
+"choices": [
+"4",
+"2",
+"3",
+"5"
+],
+"answer": 2,
+"why": "Three periods of 20 minutes."
+},
+{
+"id": "general-011",
+"topic": "general",
+"q": "How many quarters are in an NBA game?",
+"choices": [
+"2",
+"3",
+"5",
+"4"
+],
+"answer": 3,
+"why": "Four 12-minute quarters."
+},
+{
+"id": "general-012",
+"topic": "general",
+"q": "How long is a quarter in the NBA?",
+"choices": [
+"12 minutes",
+"10 minutes",
+"15 minutes",
+"20 minutes"
+],
+"answer": 0,
+"why": "NBA quarters are 12 minutes."
+},
+{
+"id": "general-013",
+"topic": "general",
+"q": "How long is a period in the NHL?",
+"choices": [
+"15 minutes",
+"20 minutes",
+"12 minutes",
+"25 minutes"
+],
+"answer": 1,
+"why": "NHL periods are 20 minutes."
+},
+{
+"id": "general-014",
+"topic": "general",
+"q": "How long is a quarter in the NFL?",
+"choices": [
+"12 minutes",
+"20 minutes",
+"15 minutes",
+"10 minutes"
+],
+"answer": 2,
+"why": "NFL quarters are 15 minutes."
+},
+{
+"id": "general-015",
+"topic": "general",
+"q": "How high is a regulation basketball rim?",
+"choices": [
+"9 feet",
+"11 feet",
+"12 feet",
+"10 feet"
+],
+"answer": 3,
+"why": "Rims are 10 feet above the floor."
+},
+{
+"id": "general-016",
+"topic": "general",
+"q": "How far apart are the bases on an MLB field?",
+"choices": [
+"90 feet",
+"60 feet",
+"100 feet",
+"80 feet"
+],
+"answer": 0,
+"why": "Bases are 90 feet apart."
+},
+{
+"id": "general-017",
+"topic": "general",
+"q": "How far is the pitcher's rubber from home plate in MLB?",
+"choices": [
+"50 feet",
+"60 feet 6 inches",
+"66 feet",
+"90 feet"
+],
+"answer": 1,
+"why": "It's 60 feet, 6 inches."
+},
+{
+"id": "general-018",
+"topic": "general",
+"q": "How long is a football field from goal line to goal line?",
+"choices": [
+"120 yards",
+"110 yards",
+"100 yards",
+"90 yards"
+],
+"answer": 2,
+"why": "100 yards, plus two 10-yard end zones."
+},
+{
+"id": "general-019",
+"topic": "general",
+"q": "In hockey, what is a hat trick?",
+"choices": [
+"Three assists in a period",
+"Three saves in a row",
+"Three penalties called on one team in a period",
+"Three goals by one player in a game"
+],
+"answer": 3,
+"why": "Fans often throw hats on the ice for one."
+},
+{
+"id": "general-020",
+"topic": "general",
+"q": "How many strikes make a strikeout?",
+"choices": [
+"3",
+"4",
+"2",
+"5"
+],
+"answer": 0,
+"why": "Three strikes and you're out."
+},
+{
+"id": "general-021",
+"topic": "general",
+"q": "How many balls does it take to draw a walk?",
+"choices": [
+"3",
+"4",
+"5",
+"2"
+],
+"answer": 1,
+"why": "Four balls is a walk."
+},
+{
+"id": "general-022",
+"topic": "general",
+"q": "How many points is a basket from behind the arc worth?",
+"choices": [
+"2",
+"4",
+"3",
+"1"
+],
+"answer": 2,
+"why": "Shots from beyond the three-point line count 3."
+},
+{
+"id": "general-023",
+"topic": "general",
+"q": "How many points is a made free throw worth?",
+"choices": [
+"2",
+"3",
+"0",
+"1"
+],
+"answer": 3,
+"why": "Each free throw is worth 1."
+},
+{
+"id": "general-024",
+"topic": "general",
+"q": "In baseball, what is a grand slam?",
+"choices": [
+"A home run with the bases loaded",
+"Four hits in one game",
+"A triple and a home run in one inning",
+"A shutout win"
+],
+"answer": 0,
+"why": "It scores four runs at once."
+},
+{
+"id": "general-025",
+"topic": "general",
+"q": "How long is a minor penalty in hockey?",
+"choices": [
+"5 minutes",
+"2 minutes",
+"1 minute",
+"10 minutes"
+],
+"answer": 1,
+"why": "A minor sends a player off for 2 minutes."
+},
+{
+"id": "general-026",
+"topic": "general",
+"q": "What is a hockey puck made of?",
+"choices": [
+"Plastic",
+"Wood",
+"Vulcanized rubber",
+"Leather"
+],
+"answer": 2,
+"why": "Pucks are hard vulcanized rubber."
+},
+{
+"id": "general-027",
+"topic": "general",
+"q": "What does MVP stand for?",
+"choices": [
+"Most Victorious Player",
+"Main Varsity Player",
+"Most Viewed Player",
+"Most Valuable Player"
+],
+"answer": 3,
+"why": "MVP means Most Valuable Player."
+},
+{
+"id": "general-028",
+"topic": "general",
+"q": "How many yards does a football offense need to gain for a first down?",
+"choices": [
+"10",
+"5",
+"15",
+"20"
+],
+"answer": 0,
+"why": "Ten yards earns a new set of downs."
+},
+{
+"id": "general-029",
+"topic": "general",
+"q": "How many downs does a football offense get to gain 10 yards?",
+"choices": [
+"3",
+"4",
+"5",
+"2"
+],
+"answer": 1,
+"why": "Four downs; teams often punt on fourth."
+},
+{
+"id": "general-030",
+"topic": "general",
+"q": "In baseball, what is a no-hitter?",
+"choices": [
+"A game where neither team hits a home run",
+"A game with no walks",
+"A game where a team gets no hits",
+"A game with no errors"
+],
+"answer": 2,
+"why": "The pitchers allow no hits for the whole game."
+},
+{
+"id": "general-031",
+"topic": "general",
+"q": "In baseball, what is a perfect game?",
+"choices": [
+"No runs are scored by either team",
+"Every pitch the starter throws is called a strike",
+"A team wins by 10 runs",
+"No batter on the other team reaches base"
+],
+"answer": 3,
+"why": "No hits, no walks, no one reaching base at all."
+},
+{
+"id": "general-032",
+"topic": "general",
+"q": "How many personal fouls foul a player out of an NBA game?",
+"choices": [
+"6",
+"5",
+"4",
+"7"
+],
+"answer": 0,
+"why": "The sixth personal foul disqualifies an NBA player."
+},
+{
+"id": "general-033",
+"topic": "general",
+"q": "What shape is a baseball infield usually called?",
+"choices": [
+"A square",
+"A diamond",
+"A triangle",
+"A circle"
+],
+"answer": 1,
+"why": "The four bases form a diamond."
+},
+{
+"id": "general-034",
+"topic": "general",
+"q": "How long is the NBA shot clock?",
+"choices": [
+"30 seconds",
+"35 seconds",
+"24 seconds",
+"20 seconds"
+],
+"answer": 2,
+"why": "The NBA has used a 24-second clock since 1954."
+},
+{
+"id": "general-035",
+"topic": "general",
+"q": "Which league's champion wins the Stanley Cup?",
+"choices": [
+"NBA",
+"MLB",
+"NFL",
+"NHL"
+],
+"answer": 3,
+"why": "The Stanley Cup goes to the NHL champion."
+},
+{
+"id": "general-036",
+"topic": "general",
+"q": "Which championship trophy is named after Vince Lombardi?",
+"choices": [
+"The Super Bowl trophy",
+"The World Series trophy",
+"The NBA Finals trophy",
+"The Stanley Cup"
+],
+"answer": 0,
+"why": "The Vince Lombardi Trophy goes to the Super Bowl winner."
+},
+{
+"id": "general-037",
+"topic": "general",
+"q": "Which championship trophy is named after Larry O'Brien?",
+"choices": [
+"The Super Bowl trophy",
+"The NBA Finals trophy",
+"The World Series trophy",
+"The College Football Playoff trophy"
+],
+"answer": 1,
+"why": "The Larry O'Brien Trophy goes to the NBA champion."
+},
+{
+"id": "general-038",
+"topic": "general",
+"q": "What is MLB's championship trophy called?",
+"choices": [
+"The Lombardi Trophy",
+"The Larry O'Brien Trophy",
+"The Commissioner's Trophy",
+"The Heisman Trophy"
+],
+"answer": 2,
+"why": "The World Series winner gets the Commissioner's Trophy."
+},
+{
+"id": "general-039",
+"topic": "general",
+"q": "In basketball, what is a double-double?",
+"choices": [
+"Two dunks in a row",
+"Scoring 20 or more points in a single game",
+"Two fouls in a row",
+"Ten or more in two stat categories"
+],
+"answer": 3,
+"why": "For example 10 points and 10 rebounds."
+},
+{
+"id": "general-040",
+"topic": "general",
+"q": "In hockey, what is the crease?",
+"choices": [
+"The marked area in front of the goal",
+"The penalty box",
+"The red line across the middle of the rink",
+"The players' bench"
+],
+"answer": 0,
+"why": "The goalie's painted area in front of the net."
+},
+{
+"id": "general-041",
+"topic": "general",
+"q": "What is the area beyond the outfield wall where relief pitchers warm up called?",
+"choices": [
+"The dugout",
+"The bullpen",
+"The on-deck circle",
+"The batter's box"
+],
+"answer": 1,
+"why": "Relievers warm up in the bullpen."
+},
+{
+"id": "nfl-001",
+"topic": "nfl",
+"q": "Which team won Super Bowl I?",
+"choices": [
+"Kansas City Chiefs",
+"Green Bay Packers",
+"Dallas Cowboys",
+"Baltimore Colts"
+],
+"answer": 1,
+"why": "The Packers beat the Chiefs in January 1967."
+},
+{
+"id": "nfl-002",
+"topic": "nfl",
+"q": "Which team did the Packers beat in Super Bowl I?",
+"choices": [
+"Oakland Raiders",
+"New York Jets",
+"Kansas City Chiefs",
+"Baltimore Colts"
+],
+"answer": 2,
+"why": "Green Bay beat Kansas City 35-10."
+},
+{
+"id": "nfl-003",
+"topic": "nfl",
+"q": "In what year was the first Super Bowl played?",
+"choices": [
+"1960",
+"1970",
+"1965",
+"1967"
+],
+"answer": 3,
+"why": "Super Bowl I was played in January 1967."
+},
+{
+"id": "nfl-004",
+"topic": "nfl",
+"q": "Who was MVP of both Super Bowl I and Super Bowl II?",
+"choices": [
+"Bart Starr",
+"Johnny Unitas",
+"Joe Namath",
+"Len Dawson"
+],
+"answer": 0,
+"why": "The Packers quarterback won the first two."
+},
+{
+"id": "nfl-005",
+"topic": "nfl",
+"q": "Which coach won the first two Super Bowls?",
+"choices": [
+"Tom Landry",
+"Vince Lombardi",
+"Don Shula",
+"George Halas"
+],
+"answer": 1,
+"why": "Lombardi's Packers won Super Bowls I and II."
+},
+{
+"id": "nfl-006",
+"topic": "nfl",
+"q": "Which team finished the 1972 season undefeated, including the Super Bowl?",
+"choices": [
+"New England Patriots",
+"Chicago Bears",
+"Miami Dolphins",
+"Pittsburgh Steelers"
+],
+"answer": 2,
+"why": "The 1972 Dolphins went 17-0."
+},
+{
+"id": "nfl-007",
+"topic": "nfl",
+"q": "Which quarterback guaranteed a win before Super Bowl III, then delivered it?",
+"choices": [
+"Johnny Unitas",
+"Bart Starr",
+"Roger Staubach",
+"Joe Namath"
+],
+"answer": 3,
+"why": "Namath's Jets beat the Colts."
+},
+{
+"id": "nfl-008",
+"topic": "nfl",
+"q": "The NFL merged with which league in 1970?",
+"choices": [
+"The AFL",
+"The USFL",
+"The CFL",
+"The WFL"
+],
+"answer": 0,
+"why": "The American Football League joined the NFL in 1970."
+},
+{
+"id": "nfl-009",
+"topic": "nfl",
+"q": "Where is the Pro Football Hall of Fame?",
+"choices": [
+"Green Bay, Wisconsin",
+"Canton, Ohio",
+"Chicago, Illinois",
+"New York City"
+],
+"answer": 1,
+"why": "It opened in Canton in 1963."
+},
+{
+"id": "nfl-010",
+"topic": "nfl",
+"q": "How many Super Bowls did Tom Brady win?",
+"choices": [
+"5",
+"6",
+"7",
+"8"
+],
+"answer": 2,
+"why": "Six with New England and one with Tampa Bay."
+},
+{
+"id": "nfl-011",
+"topic": "nfl",
+"q": "Which team won Super Bowl LI after trailing 28-3?",
+"choices": [
+"Atlanta Falcons",
+"Philadelphia Eagles",
+"Seattle Seahawks",
+"New England Patriots"
+],
+"answer": 3,
+"why": "The Patriots beat Atlanta in overtime."
+},
+{
+"id": "nfl-012",
+"topic": "nfl",
+"q": "Which team was the first to win a Super Bowl in its own home stadium?",
+"choices": [
+"Tampa Bay Buccaneers",
+"Los Angeles Rams",
+"Miami Dolphins",
+"New Orleans Saints"
+],
+"answer": 0,
+"why": "They won Super Bowl LV in Tampa in February 2021."
+},
+{
+"id": "nfl-013",
+"topic": "nfl",
+"q": "Which team caught the 'Immaculate Reception' in 1972?",
+"choices": [
+"Oakland Raiders",
+"Pittsburgh Steelers",
+"Dallas Cowboys",
+"Miami Dolphins"
+],
+"answer": 1,
+"why": "Franco Harris scored against the Raiders."
+},
+{
+"id": "nfl-014",
+"topic": "nfl",
+"q": "Who made 'The Catch' in the January 1982 NFC Championship?",
+"choices": [
+"Jerry Rice",
+"Lynn Swann",
+"Dwight Clark",
+"Drew Pearson"
+],
+"answer": 2,
+"why": "Clark's catch from Joe Montana beat Dallas."
+},
+{
+"id": "nfl-015",
+"topic": "nfl",
+"q": "Which team won the 'Music City Miracle' playoff game in January 2000?",
+"choices": [
+"Buffalo Bills",
+"Indianapolis Colts",
+"Jacksonville Jaguars",
+"Tennessee Titans"
+],
+"answer": 3,
+"why": "The Titans beat the Bills on a kickoff return."
+},
+{
+"id": "nfl-016",
+"topic": "nfl",
+"q": "Which team broke the Patriots' perfect season in Super Bowl XLII?",
+"choices": [
+"New York Giants",
+"Philadelphia Eagles",
+"Indianapolis Colts",
+"Pittsburgh Steelers"
+],
+"answer": 0,
+"why": "The Giants won 17-14 in February 2008."
+},
+{
+"id": "nfl-017",
+"topic": "nfl",
+"q": "Who made the 'helmet catch' in Super Bowl XLII?",
+"choices": [
+"Plaxico Burress",
+"David Tyree",
+"Eli Manning",
+"Victor Cruz"
+],
+"answer": 1,
+"why": "Tyree pinned the ball to his helmet."
+},
+{
+"id": "nfl-018",
+"topic": "nfl",
+"q": "In 2013, who set the single-season record with 55 touchdown passes?",
+"choices": [
+"Tom Brady",
+"Drew Brees",
+"Peyton Manning",
+"Aaron Rodgers"
+],
+"answer": 2,
+"why": "Manning threw 55 for Denver."
+},
+{
+"id": "nfl-019",
+"topic": "nfl",
+"q": "In 1984, Eric Dickerson set the single-season rushing record with which team?",
+"choices": [
+"Indianapolis Colts",
+"Chicago Bears",
+"Dallas Cowboys",
+"Los Angeles Rams"
+],
+"answer": 3,
+"why": "He ran for 2,105 yards."
+},
+{
+"id": "nfl-020",
+"topic": "nfl",
+"q": "In 2002, who passed Walter Payton as the NFL's career rushing leader?",
+"choices": [
+"Emmitt Smith",
+"Barry Sanders",
+"Jim Brown",
+"Eric Dickerson"
+],
+"answer": 0,
+"why": "Smith did it with Dallas."
+},
+{
+"id": "nfl-021",
+"topic": "nfl",
+"q": "Which franchise began as the Decatur Staleys?",
+"choices": [
+"Green Bay Packers",
+"Chicago Bears",
+"Arizona Cardinals",
+"Detroit Lions"
+],
+"answer": 1,
+"why": "The Staleys moved to Chicago and became the Bears."
+},
+{
+"id": "nfl-022",
+"topic": "nfl",
+"q": "The Raiders moved from Oakland to which city in 2020?",
+"choices": [
+"Los Angeles",
+"San Antonio",
+"Las Vegas",
+"Sacramento"
+],
+"answer": 2,
+"why": "They became the Las Vegas Raiders."
+},
+{
+"id": "nfl-023",
+"topic": "nfl",
+"q": "The Houston Oilers became which team?",
+"choices": [
+"Houston Texans",
+"Indianapolis Colts",
+"Jacksonville Jaguars",
+"Tennessee Titans"
+],
+"answer": 3,
+"why": "They moved to Tennessee and took the Titans name in 1999."
+},
+{
+"id": "nfl-024",
+"topic": "nfl",
+"q": "The Baltimore Colts moved to which city in 1984?",
+"choices": [
+"Indianapolis",
+"St. Louis",
+"Phoenix",
+"Los Angeles"
+],
+"answer": 0,
+"why": "They've been the Indianapolis Colts since."
+},
+{
+"id": "nfl-025",
+"topic": "nfl",
+"q": "The Cleveland Browns franchise moved in 1996 and became which team?",
+"choices": [
+"Tennessee Titans",
+"Baltimore Ravens",
+"Houston Texans",
+"Jacksonville Jaguars"
+],
+"answer": 1,
+"why": "Cleveland kept the Browns name, colors and history."
+},
+{
+"id": "nfl-026",
+"topic": "nfl",
+"q": "In what year did the Houston Texans join the NFL, making it 32 teams?",
+"choices": [
+"1995",
+"1999",
+"2002",
+"2005"
+],
+"answer": 2,
+"why": "The Texans began play in 2002."
+},
+{
+"id": "nfl-027",
+"topic": "nfl",
+"q": "Jerry Rice played most of his career for which team?",
+"choices": [
+"Oakland Raiders",
+"Seattle Seahawks",
+"Dallas Cowboys",
+"San Francisco 49ers"
+],
+"answer": 3,
+"why": "He spent 16 seasons with the 49ers."
+},
+{
+"id": "nfl-028",
+"topic": "nfl",
+"q": "Which team won Super Bowl XX, beating the Patriots 46-10?",
+"choices": [
+"Chicago Bears",
+"San Francisco 49ers",
+"New York Giants",
+"Washington"
+],
+"answer": 0,
+"why": "The 1985 Bears won it in January 1986."
+},
+{
+"id": "nfl-029",
+"topic": "nfl",
+"q": "Which team won three Super Bowls in four seasons in the 1990s?",
+"choices": [
+"San Francisco 49ers",
+"Dallas Cowboys",
+"Denver Broncos",
+"Green Bay Packers"
+],
+"answer": 1,
+"why": "Dallas won Super Bowls XXVII, XXVIII and XXX."
+},
+{
+"id": "nfl-030",
+"topic": "nfl",
+"q": "Which team lost four Super Bowls in a row from 1991 to 1994?",
+"choices": [
+"Minnesota Vikings",
+"Denver Broncos",
+"Buffalo Bills",
+"Miami Dolphins"
+],
+"answer": 2,
+"why": "Buffalo lost Super Bowls XXV through XXVIII."
+},
+{
+"id": "nfl-031",
+"topic": "nfl",
+"q": "What is the last pick of the NFL Draft nicknamed?",
+"choices": [
+"Mr. Last Call",
+"The Last Man Standing",
+"Mr. Lucky",
+"Mr. Irrelevant"
+],
+"answer": 3,
+"why": "The final pick each year is 'Mr. Irrelevant'."
+},
+{
+"id": "nfl-032",
+"topic": "nfl",
+"q": "Who was the first pick of the 1998 NFL Draft?",
+"choices": [
+"Peyton Manning",
+"Ryan Leaf",
+"Randy Moss",
+"Charles Woodson"
+],
+"answer": 0,
+"why": "The Colts took Manning first."
+},
+{
+"id": "nfl-033",
+"topic": "nfl",
+"q": "In 2021, Justin Tucker set the then-record for the longest field goal. How many yards?",
+"choices": [
+"63",
+"66",
+"64",
+"70"
+],
+"answer": 1,
+"why": "A 66-yarder against Detroit; Cam Little kicked 68 in 2025."
+},
+{
+"id": "nfl-034",
+"topic": "nfl",
+"q": "Since 2015, from which yard line is an NFL extra-point kick snapped?",
+"choices": [
+"2-yard line",
+"10-yard line",
+"15-yard line",
+"20-yard line"
+],
+"answer": 2,
+"why": "The kick was moved back to the 15 in 2015."
+},
+{
+"id": "nfl-035",
+"topic": "nfl",
+"q": "From which yard line is an NFL two-point try snapped?",
+"choices": [
+"3-yard line",
+"5-yard line",
+"1-yard line",
+"2-yard line"
+],
+"answer": 3,
+"why": "Two-point tries start at the 2."
+},
+{
+"id": "nfl-036",
+"topic": "nfl",
+"q": "Starting in the 2020 season, how many teams made the NFL playoffs?",
+"choices": [
+"14",
+"12",
+"16",
+"10"
+],
+"answer": 0,
+"why": "The field grew from 12 to 14 teams."
+},
+{
+"id": "nfl-037",
+"topic": "nfl",
+"q": "Who is the NFL's championship trophy named after?",
+"choices": [
+"George Halas",
+"Vince Lombardi",
+"Pete Rozelle",
+"Tom Landry"
+],
+"answer": 1,
+"why": "The Vince Lombardi Trophy."
+},
+{
+"id": "nfl-038",
+"topic": "nfl",
+"q": "Which team is the only one owned by its fans as a community-owned nonprofit?",
+"choices": [
+"Buffalo Bills",
+"Kansas City Chiefs",
+"Green Bay Packers",
+"Pittsburgh Steelers"
+],
+"answer": 2,
+"why": "The Packers are owned by shareholders in the community."
+},
+{
+"id": "nfl-039",
+"topic": "nfl",
+"q": "How long is an NFL regular-season overtime period, since 2017?",
+"choices": [
+"15 minutes",
+"5 minutes",
+"12 minutes",
+"10 minutes"
+],
+"answer": 3,
+"why": "Regular-season overtime was cut from 15 to 10 minutes in 2017."
+},
+{
+"id": "nfl-040",
+"topic": "nfl",
+"q": "Which defensive tackle also scored a touchdown in Super Bowl XX?",
+"choices": [
+"William 'The Refrigerator' Perry",
+"Mike Singletary",
+"Richard Dent",
+"Dan Hampton"
+],
+"answer": 0,
+"why": "Perry ran one in for the Bears."
+},
+{
+"id": "cfb-001",
+"topic": "cfb",
+"q": "Which school played Princeton in the first college football game in 1869?",
+"choices": [
+"Harvard",
+"Rutgers",
+"Yale",
+"Columbia"
+],
+"answer": 1,
+"why": "Rutgers won that first game."
+},
+{
+"id": "cfb-002",
+"topic": "cfb",
+"q": "Who is the only player to win the Heisman Trophy twice?",
+"choices": [
+"Tim Tebow",
+"Herschel Walker",
+"Archie Griffin",
+"Doug Flutie"
+],
+"answer": 2,
+"why": "Griffin won in 1974 and 1975 for Ohio State."
+},
+{
+"id": "cfb-003",
+"topic": "cfb",
+"q": "Who won the first Heisman Trophy in 1935?",
+"choices": [
+"Red Grange",
+"Doc Blanchard",
+"Tom Harmon",
+"Jay Berwanger"
+],
+"answer": 3,
+"why": "Berwanger played for the University of Chicago."
+},
+{
+"id": "cfb-004",
+"topic": "cfb",
+"q": "Which is the oldest college bowl game?",
+"choices": [
+"Rose Bowl",
+"Orange Bowl",
+"Sugar Bowl",
+"Cotton Bowl"
+],
+"answer": 0,
+"why": "The first Rose Bowl was played in 1902."
+},
+{
+"id": "cfb-005",
+"topic": "cfb",
+"q": "In which city is the Rose Bowl played?",
+"choices": [
+"Los Angeles",
+"Pasadena",
+"San Diego",
+"Anaheim"
+],
+"answer": 1,
+"why": "The Rose Bowl stadium is in Pasadena, California."
+},
+{
+"id": "cfb-006",
+"topic": "cfb",
+"q": "Which bowl is called 'The Granddaddy of Them All'?",
+"choices": [
+"Sugar Bowl",
+"Fiesta Bowl",
+"Rose Bowl",
+"Orange Bowl"
+],
+"answer": 2,
+"why": "It's the oldest bowl game."
+},
+{
+"id": "cfb-007",
+"topic": "cfb",
+"q": "'The Game' is the rivalry between Ohio State and which school?",
+"choices": [
+"Penn State",
+"Michigan State",
+"Wisconsin",
+"Michigan"
+],
+"answer": 3,
+"why": "Ohio State and Michigan have played since 1897."
+},
+{
+"id": "cfb-008",
+"topic": "cfb",
+"q": "The Iron Bowl is played between Alabama and which school?",
+"choices": [
+"Auburn",
+"LSU",
+"Tennessee",
+"Georgia"
+],
+"answer": 0,
+"why": "It's the in-state Alabama rivalry."
+},
+{
+"id": "cfb-009",
+"topic": "cfb",
+"q": "The Red River Rivalry is between Texas and which school?",
+"choices": [
+"Texas A&M",
+"Oklahoma",
+"Arkansas",
+"Baylor"
+],
+"answer": 1,
+"why": "It's played in Dallas each year."
+},
+{
+"id": "cfb-010",
+"topic": "cfb",
+"q": "The Egg Bowl is played between Mississippi State and which school?",
+"choices": [
+"Alabama",
+"LSU",
+"Ole Miss",
+"Southern Miss"
+],
+"answer": 2,
+"why": "It decides the Golden Egg trophy."
+},
+{
+"id": "cfb-011",
+"topic": "cfb",
+"q": "In which season did the College Football Playoff begin?",
+"choices": [
+"2010",
+"2012",
+"2016",
+"2014"
+],
+"answer": 3,
+"why": "The first playoff decided the 2014 champion."
+},
+{
+"id": "cfb-012",
+"topic": "cfb",
+"q": "Which school won the first College Football Playoff title?",
+"choices": [
+"Ohio State",
+"Alabama",
+"Oregon",
+"Clemson"
+],
+"answer": 0,
+"why": "Ohio State beat Oregon in January 2015."
+},
+{
+"id": "cfb-013",
+"topic": "cfb",
+"q": "In the 2024 season, the College Football Playoff grew from 4 teams to how many?",
+"choices": [
+"6",
+"12",
+"8",
+"16"
+],
+"answer": 1,
+"why": "The first 12-team playoff decided the 2024 champion."
+},
+{
+"id": "cfb-014",
+"topic": "cfb",
+"q": "In what year did the BCS begin?",
+"choices": [
+"1992",
+"2002",
+"1998",
+"2006"
+],
+"answer": 2,
+"why": "The Bowl Championship Series started with the 1998 season."
+},
+{
+"id": "cfb-015",
+"topic": "cfb",
+"q": "How many national titles did Nick Saban win as a head coach?",
+"choices": [
+"5",
+"6",
+"8",
+"7"
+],
+"answer": 3,
+"why": "One at LSU and six at Alabama."
+},
+{
+"id": "cfb-016",
+"topic": "cfb",
+"q": "Coach Paul 'Bear' Bryant is most famous for coaching which school?",
+"choices": [
+"Alabama",
+"Texas A&M",
+"Kentucky",
+"Maryland"
+],
+"answer": 0,
+"why": "Bryant coached Alabama from 1958 to 1982."
+},
+{
+"id": "cfb-017",
+"topic": "cfb",
+"q": "Knute Rockne coached which school?",
+"choices": [
+"Army",
+"Notre Dame",
+"Michigan",
+"USC"
+],
+"answer": 1,
+"why": "Rockne coached the Fighting Irish from 1918 to 1930."
+},
+{
+"id": "cfb-018",
+"topic": "cfb",
+"q": "Which stadium is nicknamed 'The Big House'?",
+"choices": [
+"Ohio Stadium",
+"Beaver Stadium",
+"Michigan Stadium",
+"Neyland Stadium"
+],
+"answer": 2,
+"why": "Michigan's stadium in Ann Arbor."
+},
+{
+"id": "cfb-019",
+"topic": "cfb",
+"q": "Besides LSU's Tiger Stadium, which school's stadium is called 'Death Valley'?",
+"choices": [
+"Auburn",
+"Missouri",
+"Memphis",
+"Clemson"
+],
+"answer": 3,
+"why": "Clemson's Memorial Stadium is also Death Valley."
+},
+{
+"id": "cfb-020",
+"topic": "cfb",
+"q": "Which school plays 'Between the Hedges'?",
+"choices": [
+"Georgia",
+"Tennessee",
+"South Carolina",
+"Florida"
+],
+"answer": 0,
+"why": "Sanford Stadium has hedges around the field."
+},
+{
+"id": "cfb-021",
+"topic": "cfb",
+"q": "Which school's stadium is nicknamed 'The Swamp'?",
+"choices": [
+"LSU",
+"Florida",
+"Miami",
+"Florida State"
+],
+"answer": 1,
+"why": "Florida's field in Gainesville."
+},
+{
+"id": "cfb-022",
+"topic": "cfb",
+"q": "Which school plays on a blue field?",
+"choices": [
+"Kentucky",
+"Duke",
+"Boise State",
+"BYU"
+],
+"answer": 2,
+"why": "Boise State's blue turf has been there since 1986."
+},
+{
+"id": "cfb-023",
+"topic": "cfb",
+"q": "In 2007, Appalachian State upset which ranked team?",
+"choices": [
+"Ohio State",
+"Oklahoma",
+"Georgia",
+"Michigan"
+],
+"answer": 3,
+"why": "App State won 34-32 at Michigan Stadium."
+},
+{
+"id": "cfb-024",
+"topic": "cfb",
+"q": "Which team won the 2013 Iron Bowl on the 'Kick Six'?",
+"choices": [
+"Auburn",
+"Alabama",
+"LSU",
+"Georgia"
+],
+"answer": 0,
+"why": "Chris Davis returned a missed field goal for a touchdown."
+},
+{
+"id": "cfb-025",
+"topic": "cfb",
+"q": "Doug Flutie's 1984 'Hail Flutie' pass won the game for which school?",
+"choices": [
+"Syracuse",
+"Boston College",
+"Penn State",
+"Pittsburgh"
+],
+"answer": 1,
+"why": "Boston College beat Miami on the last play."
+},
+{
+"id": "cfb-026",
+"topic": "cfb",
+"q": "Vince Young led Texas past which team to win the national title in the January 2006 Rose Bowl?",
+"choices": [
+"Ohio State",
+"Oklahoma",
+"USC",
+"Penn State"
+],
+"answer": 2,
+"why": "Texas won 41-38."
+},
+{
+"id": "cfb-027",
+"topic": "cfb",
+"q": "Who became the first sophomore to win the Heisman, in 2007?",
+"choices": [
+"Johnny Manziel",
+"Sam Bradford",
+"Lamar Jackson",
+"Tim Tebow"
+],
+"answer": 3,
+"why": "Tebow played quarterback at Florida."
+},
+{
+"id": "cfb-028",
+"topic": "cfb",
+"q": "Barry Sanders won the 1988 Heisman playing for which school?",
+"choices": [
+"Oklahoma State",
+"Oklahoma",
+"Texas",
+"Nebraska"
+],
+"answer": 0,
+"why": "He ran for over 2,600 yards that season."
+},
+{
+"id": "cfb-029",
+"topic": "cfb",
+"q": "Bo Jackson won the 1985 Heisman playing for which school?",
+"choices": [
+"Alabama",
+"Auburn",
+"Georgia",
+"LSU"
+],
+"answer": 1,
+"why": "He later played in the NFL and MLB."
+},
+{
+"id": "cfb-030",
+"topic": "cfb",
+"q": "Which award goes to the nation's top college running back?",
+"choices": [
+"Davey O'Brien Award",
+"Biletnikoff Award",
+"Doak Walker Award",
+"Outland Trophy"
+],
+"answer": 2,
+"why": "Named for SMU star Doak Walker."
+},
+{
+"id": "cfb-031",
+"topic": "cfb",
+"q": "Which award goes to the nation's top college receiver?",
+"choices": [
+"Doak Walker Award",
+"Maxwell Award",
+"Lombardi Award",
+"Biletnikoff Award"
+],
+"answer": 3,
+"why": "Named for Fred Biletnikoff."
+},
+{
+"id": "cfb-032",
+"topic": "cfb",
+"q": "Which award goes to the nation's top college quarterback?",
+"choices": [
+"Davey O'Brien Award",
+"Doak Walker Award",
+"Biletnikoff Award",
+"Bronko Nagurski Trophy"
+],
+"answer": 0,
+"why": "Named for TCU's Davey O'Brien."
+},
+{
+"id": "cfb-033",
+"topic": "cfb",
+"q": "Which award goes to the nation's top college linebacker?",
+"choices": [
+"Outland Trophy",
+"Butkus Award",
+"Biletnikoff Award",
+"Lou Groza Award"
+],
+"answer": 1,
+"why": "Named for Dick Butkus."
+},
+{
+"id": "cfb-034",
+"topic": "cfb",
+"q": "The Little Brown Jug trophy is played for by Michigan and which school?",
+"choices": [
+"Michigan State",
+"Ohio State",
+"Minnesota",
+"Wisconsin"
+],
+"answer": 2,
+"why": "It's one of the oldest trophies in college football."
+},
+{
+"id": "cfb-035",
+"topic": "cfb",
+"q": "Paul Bunyan's Axe goes to the winner of Wisconsin vs which school?",
+"choices": [
+"Iowa",
+"Michigan",
+"Northwestern",
+"Minnesota"
+],
+"answer": 3,
+"why": "Wisconsin and Minnesota play for the Axe."
+},
+{
+"id": "cfb-036",
+"topic": "cfb",
+"q": "The Commander-in-Chief's Trophy is shared by Army, Navy and which school?",
+"choices": [
+"Air Force",
+"Coast Guard",
+"Marine Corps",
+"The Citadel"
+],
+"answer": 0,
+"why": "It goes to the best of the three service academies."
+},
+{
+"id": "cfb-037",
+"topic": "cfb",
+"q": "In college football, how many feet must a receiver get in bounds for a catch?",
+"choices": [
+"Two",
+"One",
+"Three",
+"Both knees"
+],
+"answer": 1,
+"why": "College needs one foot; the NFL needs two."
+},
+{
+"id": "cfb-038",
+"topic": "cfb",
+"q": "Since 2021, from which overtime do college teams stop running drives and just alternate two-point plays?",
+"choices": [
+"First",
+"Second",
+"Third",
+"Fourth"
+],
+"answer": 2,
+"why": "From the third overtime on, each team gets one two-point try per round."
+},
+{
+"id": "cfb-039",
+"topic": "cfb",
+"q": "Which school's stadium overlooks the 'Touchdown Jesus' mural?",
+"choices": [
+"Boston College",
+"Georgetown",
+"BYU",
+"Notre Dame"
+],
+"answer": 3,
+"why": "The mural is on the Hesburgh Library."
+},
+{
+"id": "cfb-040",
+"topic": "cfb",
+"q": "Which award goes to the nation's best college interior lineman?",
+"choices": [
+"Outland Trophy",
+"Heisman Trophy",
+"Doak Walker Award",
+"Biletnikoff Award"
+],
+"answer": 0,
+"why": "Named for John Outland."
+},
+{
+"id": "nba-001",
+"topic": "nba",
+"q": "How many NBA championships did Bill Russell win as a player?",
+"choices": [
+"8",
+"11",
+"10",
+"13"
+],
+"answer": 1,
+"why": "All with the Boston Celtics."
+},
+{
+"id": "nba-002",
+"topic": "nba",
+"q": "How many points did Wilt Chamberlain score in one game in 1962?",
+"choices": [
+"81",
+"90",
+"100",
+"73"
+],
+"answer": 2,
+"why": "It's still the NBA single-game record."
+},
+{
+"id": "nba-003",
+"topic": "nba",
+"q": "Against which team did Wilt Chamberlain score 100 points?",
+"choices": [
+"Boston Celtics",
+"Los Angeles Lakers",
+"Detroit Pistons",
+"New York Knicks"
+],
+"answer": 3,
+"why": "It happened in Hershey, Pennsylvania."
+},
+{
+"id": "nba-004",
+"topic": "nba",
+"q": "How many NBA championships did Michael Jordan win?",
+"choices": [
+"6",
+"5",
+"4",
+"7"
+],
+"answer": 0,
+"why": "Two three-peats with the Bulls."
+},
+{
+"id": "nba-005",
+"topic": "nba",
+"q": "Michael Jordan won all his titles with which team?",
+"choices": [
+"Washington Wizards",
+"Chicago Bulls",
+"Los Angeles Lakers",
+"Detroit Pistons"
+],
+"answer": 1,
+"why": "1991-93 and 1996-98."
+},
+{
+"id": "nba-006",
+"topic": "nba",
+"q": "Kobe Bryant scored 81 points in 2006 against which team?",
+"choices": [
+"Phoenix Suns",
+"Boston Celtics",
+"Toronto Raptors",
+"Utah Jazz"
+],
+"answer": 2,
+"why": "Only Wilt Chamberlain's 100 and Bam Adebayo's 83 (2026) are higher."
+},
+{
+"id": "nba-007",
+"topic": "nba",
+"q": "Kobe Bryant played his entire NBA career with which team?",
+"choices": [
+"Charlotte Hornets",
+"Philadelphia 76ers",
+"Chicago Bulls",
+"Los Angeles Lakers"
+],
+"answer": 3,
+"why": "Twenty seasons with the Lakers."
+},
+{
+"id": "nba-008",
+"topic": "nba",
+"q": "Who passed Kareem Abdul-Jabbar as the NBA's career scoring leader in 2023?",
+"choices": [
+"LeBron James",
+"Kevin Durant",
+"Karl Malone",
+"Kobe Bryant"
+],
+"answer": 0,
+"why": "He passed Kareem in February 2023."
+},
+{
+"id": "nba-009",
+"topic": "nba",
+"q": "Which team drafted LeBron James in 2003?",
+"choices": [
+"Miami Heat",
+"Cleveland Cavaliers",
+"Los Angeles Lakers",
+"Minnesota Timberwolves"
+],
+"answer": 1,
+"why": "He was the first pick, from Akron."
+},
+{
+"id": "nba-010",
+"topic": "nba",
+"q": "Who was picked first in the 1984 NBA Draft, ahead of Michael Jordan?",
+"choices": [
+"Sam Bowie",
+"Charles Barkley",
+"Hakeem Olajuwon",
+"Patrick Ewing"
+],
+"answer": 2,
+"why": "Houston took Olajuwon first; Jordan went third."
+},
+{
+"id": "nba-011",
+"topic": "nba",
+"q": "With which pick was Michael Jordan taken in the 1984 draft?",
+"choices": [
+"First",
+"Second",
+"Fifth",
+"Third"
+],
+"answer": 3,
+"why": "Behind Olajuwon and Sam Bowie."
+},
+{
+"id": "nba-012",
+"topic": "nba",
+"q": "The first 'Dream Team' played at which Olympics?",
+"choices": [
+"1992 Barcelona",
+"1988 Seoul",
+"1996 Atlanta",
+"1984 Los Angeles"
+],
+"answer": 0,
+"why": "The first US Olympic team with NBA players."
+},
+{
+"id": "nba-013",
+"topic": "nba",
+"q": "In which season did the NBA add the three-point line?",
+"choices": [
+"1967-68",
+"1979-80",
+"1985-86",
+"1990-91"
+],
+"answer": 1,
+"why": "The three-pointer arrived in 1979-80."
+},
+{
+"id": "nba-014",
+"topic": "nba",
+"q": "Which player is said to be the silhouette in the NBA logo?",
+"choices": [
+"Bob Cousy",
+"Elgin Baylor",
+"Jerry West",
+"Oscar Robertson"
+],
+"answer": 2,
+"why": "The logo is widely said to be West."
+},
+{
+"id": "nba-015",
+"topic": "nba",
+"q": "In what year was the 24-second shot clock introduced?",
+"choices": [
+"1946",
+"1962",
+"1970",
+"1954"
+],
+"answer": 3,
+"why": "It sped the game up right away."
+},
+{
+"id": "nba-016",
+"topic": "nba",
+"q": "Who invented basketball?",
+"choices": [
+"James Naismith",
+"Abner Doubleday",
+"Walter Camp",
+"Phog Allen"
+],
+"answer": 0,
+"why": "Naismith invented it in 1891."
+},
+{
+"id": "nba-017",
+"topic": "nba",
+"q": "In what year was basketball invented?",
+"choices": [
+"1875",
+"1891",
+"1901",
+"1912"
+],
+"answer": 1,
+"why": "In Springfield, Massachusetts."
+},
+{
+"id": "nba-018",
+"topic": "nba",
+"q": "What did James Naismith first use as baskets?",
+"choices": [
+"Barrels",
+"Laundry hoops",
+"Peach baskets",
+"Fishing nets"
+],
+"answer": 2,
+"why": "Someone had to get the ball out after each score."
+},
+{
+"id": "nba-019",
+"topic": "nba",
+"q": "The Golden State Warriors went 73-9 in which season?",
+"choices": [
+"2014-15",
+"2016-17",
+"2017-18",
+"2015-16"
+],
+"answer": 3,
+"why": "The best regular-season record ever."
+},
+{
+"id": "nba-020",
+"topic": "nba",
+"q": "Which team won the 2016 NBA Finals after trailing 3-1?",
+"choices": [
+"Cleveland Cavaliers",
+"Golden State Warriors",
+"Miami Heat",
+"San Antonio Spurs"
+],
+"answer": 0,
+"why": "The first Finals comeback from 3-1."
+},
+{
+"id": "nba-021",
+"topic": "nba",
+"q": "The Lakers moved to Los Angeles from which city?",
+"choices": [
+"Detroit",
+"Minneapolis",
+"Chicago",
+"Seattle"
+],
+"answer": 1,
+"why": "They moved in 1960; Minnesota is the 'Land of 10,000 Lakes'."
+},
+{
+"id": "nba-022",
+"topic": "nba",
+"q": "The Seattle SuperSonics moved in 2008 and became which team?",
+"choices": [
+"Memphis Grizzlies",
+"New Orleans Pelicans",
+"Oklahoma City Thunder",
+"Minnesota Timberwolves"
+],
+"answer": 2,
+"why": "They started play in Oklahoma City in 2008-09."
+},
+{
+"id": "nba-023",
+"topic": "nba",
+"q": "The Vancouver Grizzlies moved to which city?",
+"choices": [
+"Seattle",
+"Charlotte",
+"New Orleans",
+"Memphis"
+],
+"answer": 3,
+"why": "They moved in 2001."
+},
+{
+"id": "nba-024",
+"topic": "nba",
+"q": "The New Jersey Nets moved to which borough in 2012?",
+"choices": [
+"Brooklyn",
+"Queens",
+"The Bronx",
+"Manhattan"
+],
+"answer": 0,
+"why": "They became the Brooklyn Nets."
+},
+{
+"id": "nba-025",
+"topic": "nba",
+"q": "Which college did Stephen Curry play for?",
+"choices": [
+"Duke",
+"Davidson",
+"Gonzaga",
+"Wake Forest"
+],
+"answer": 1,
+"why": "He led Davidson to the 2008 Elite Eight."
+},
+{
+"id": "nba-026",
+"topic": "nba",
+"q": "Larry Bird played his whole NBA career with which team?",
+"choices": [
+"Indiana Pacers",
+"Los Angeles Lakers",
+"Boston Celtics",
+"Detroit Pistons"
+],
+"answer": 2,
+"why": "He won three titles in Boston."
+},
+{
+"id": "nba-027",
+"topic": "nba",
+"q": "What was Kareem Abdul-Jabbar's signature shot called?",
+"choices": [
+"The fadeaway",
+"The finger roll",
+"The dream shake",
+"The skyhook"
+],
+"answer": 3,
+"why": "A hook shot released very high."
+},
+{
+"id": "nba-028",
+"topic": "nba",
+"q": "Dirk Nowitzki played his entire career with which team?",
+"choices": [
+"Dallas Mavericks",
+"Phoenix Suns",
+"San Antonio Spurs",
+"Houston Rockets"
+],
+"answer": 0,
+"why": "21 seasons in Dallas."
+},
+{
+"id": "nba-029",
+"topic": "nba",
+"q": "Tim Duncan played his entire career with which team?",
+"choices": [
+"Houston Rockets",
+"San Antonio Spurs",
+"Dallas Mavericks",
+"Boston Celtics"
+],
+"answer": 1,
+"why": "He won five titles with San Antonio."
+},
+{
+"id": "nba-030",
+"topic": "nba",
+"q": "Allen Iverson is best known for playing for which team?",
+"choices": [
+"Denver Nuggets",
+"Detroit Pistons",
+"Philadelphia 76ers",
+"Memphis Grizzlies"
+],
+"answer": 2,
+"why": "He was the 1996 first pick by Philadelphia."
+},
+{
+"id": "nba-031",
+"topic": "nba",
+"q": "Shaquille O'Neal won his first title with which team?",
+"choices": [
+"Orlando Magic",
+"Miami Heat",
+"Boston Celtics",
+"Los Angeles Lakers"
+],
+"answer": 3,
+"why": "In 2000, the first of three straight."
+},
+{
+"id": "nba-032",
+"topic": "nba",
+"q": "The 2004 'Malice at the Palace' was between the Pistons and which team?",
+"choices": [
+"Indiana Pacers",
+"Chicago Bulls",
+"New York Knicks",
+"Cleveland Cavaliers"
+],
+"answer": 0,
+"why": "It happened in Auburn Hills, Michigan."
+},
+{
+"id": "nba-033",
+"topic": "nba",
+"q": "In basketball, what is a quadruple-double?",
+"choices": [
+"Four three-pointers in a row",
+"Ten or more in four stat categories",
+"Forty or more points and four or more assists",
+"Four dunks in a quarter"
+],
+"answer": 1,
+"why": "It has only happened a handful of times in the NBA."
+},
+{
+"id": "nba-034",
+"topic": "nba",
+"q": "Since 2009, the NBA Finals MVP trophy is named after whom?",
+"choices": [
+"Magic Johnson",
+"Larry Bird",
+"Bill Russell",
+"Wilt Chamberlain"
+],
+"answer": 2,
+"why": "The Bill Russell Finals MVP Award."
+},
+{
+"id": "nba-035",
+"topic": "nba",
+"q": "Who won Finals MVP in 1969 even though his team lost?",
+"choices": [
+"Elgin Baylor",
+"Wilt Chamberlain",
+"Bill Russell",
+"Jerry West"
+],
+"answer": 3,
+"why": "The only Finals MVP from a losing team."
+},
+{
+"id": "nba-036",
+"topic": "nba",
+"q": "Ray Allen's famous corner three in the 2013 Finals was for which team?",
+"choices": [
+"Miami Heat",
+"Boston Celtics",
+"San Antonio Spurs",
+"Milwaukee Bucks"
+],
+"answer": 0,
+"why": "It tied Game 6 against San Antonio."
+},
+{
+"id": "nba-037",
+"topic": "nba",
+"q": "Since 2022-23, the NBA regular-season MVP trophy is named after whom?",
+"choices": [
+"Bill Russell",
+"Michael Jordan",
+"Kareem Abdul-Jabbar",
+"LeBron James"
+],
+"answer": 1,
+"why": "The Michael Jordan Trophy."
+},
+{
+"id": "nba-038",
+"topic": "nba",
+"q": "Yao Ming played his NBA career with which team?",
+"choices": [
+"Golden State Warriors",
+"Los Angeles Clippers",
+"Houston Rockets",
+"Dallas Mavericks"
+],
+"answer": 2,
+"why": "The first pick of the 2002 draft."
+},
+{
+"id": "nba-039",
+"topic": "nba",
+"q": "What did Dikembe Mutombo's famous finger wag celebrate?",
+"choices": [
+"A dunk",
+"A three-pointer",
+"A steal",
+"A blocked shot"
+],
+"answer": 3,
+"why": "He wagged his finger after blocks."
+},
+{
+"id": "nba-040",
+"topic": "nba",
+"q": "How far is the NBA three-point line at the top of the key?",
+"choices": [
+"23 feet 9 inches",
+"20 feet 9 inches",
+"22 feet",
+"25 feet"
+],
+"answer": 0,
+"why": "It's 22 feet in the corners."
+},
+{
+"id": "mlb-001",
+"topic": "mlb",
+"q": "How many home runs did Babe Ruth hit in 1927?",
+"choices": [
+"54",
+"60",
+"59",
+"61"
+],
+"answer": 1,
+"why": "It stood as the season record until 1961."
+},
+{
+"id": "mlb-002",
+"topic": "mlb",
+"q": "In 1961, Roger Maris hit 61 home runs for which team?",
+"choices": [
+"Boston Red Sox",
+"Detroit Tigers",
+"New York Yankees",
+"Kansas City Athletics"
+],
+"answer": 2,
+"why": "He passed Babe Ruth's 60."
+},
+{
+"id": "mlb-003",
+"topic": "mlb",
+"q": "Hank Aaron broke Babe Ruth's career home run record in 1974 playing for which team?",
+"choices": [
+"Milwaukee Brewers",
+"Cincinnati Reds",
+"Los Angeles Dodgers",
+"Atlanta Braves"
+],
+"answer": 3,
+"why": "Home run 715 came in Atlanta."
+},
+{
+"id": "mlb-004",
+"topic": "mlb",
+"q": "How many career home runs did Hank Aaron hit?",
+"choices": [
+"755",
+"714",
+"762",
+"660"
+],
+"answer": 0,
+"why": "Aaron finished with 755."
+},
+{
+"id": "mlb-005",
+"topic": "mlb",
+"q": "Jackie Robinson broke MLB's color barrier in 1947 with which team?",
+"choices": [
+"New York Giants",
+"Brooklyn Dodgers",
+"Boston Braves",
+"St. Louis Cardinals"
+],
+"answer": 1,
+"why": "He debuted on April 15, 1947."
+},
+{
+"id": "mlb-006",
+"topic": "mlb",
+"q": "Which jersey number is retired across all of MLB for Jackie Robinson?",
+"choices": [
+"44",
+"21",
+"42",
+"24"
+],
+"answer": 2,
+"why": "Every player wears 42 on Jackie Robinson Day."
+},
+{
+"id": "mlb-007",
+"topic": "mlb",
+"q": "Cal Ripken Jr. played in how many consecutive games?",
+"choices": [
+"2,130",
+"2,500",
+"3,000",
+"2,632"
+],
+"answer": 3,
+"why": "He passed Lou Gehrig's 2,130 in 1995."
+},
+{
+"id": "mlb-008",
+"topic": "mlb",
+"q": "What was Lou Gehrig's nickname?",
+"choices": [
+"The Iron Horse",
+"The Bambino",
+"The Yankee Clipper",
+"Mr. October"
+],
+"answer": 0,
+"why": "Earned by his long streak of games played."
+},
+{
+"id": "mlb-009",
+"topic": "mlb",
+"q": "In 1941, Ted Williams hit what average, the last .400 season?",
+"choices": [
+".400",
+".406",
+".412",
+".398"
+],
+"answer": 1,
+"why": "No one has hit .400 since."
+},
+{
+"id": "mlb-010",
+"topic": "mlb",
+"q": "How many games long was Joe DiMaggio's 1941 hitting streak?",
+"choices": [
+"44",
+"61",
+"56",
+"50"
+],
+"answer": 2,
+"why": "Still the MLB record."
+},
+{
+"id": "mlb-011",
+"topic": "mlb",
+"q": "How many career wins did Cy Young have?",
+"choices": [
+"417",
+"373",
+"600",
+"511"
+],
+"answer": 3,
+"why": "The pitching award is named after him."
+},
+{
+"id": "mlb-012",
+"topic": "mlb",
+"q": "How many no-hitters did Nolan Ryan throw?",
+"choices": [
+"7",
+"4",
+"5",
+"9"
+],
+"answer": 0,
+"why": "The most in MLB history."
+},
+{
+"id": "mlb-013",
+"topic": "mlb",
+"q": "How many career strikeouts did Nolan Ryan finish with?",
+"choices": [
+"4,875",
+"5,714",
+"5,000",
+"6,102"
+],
+"answer": 1,
+"why": "Ryan pitched 27 seasons."
+},
+{
+"id": "mlb-014",
+"topic": "mlb",
+"q": "How many career hits did Pete Rose finish with?",
+"choices": [
+"4,189",
+"3,630",
+"4,256",
+"4,000"
+],
+"answer": 2,
+"why": "He passed Ty Cobb in 1985."
+},
+{
+"id": "mlb-015",
+"topic": "mlb",
+"q": "How many career stolen bases did Rickey Henderson finish with?",
+"choices": [
+"938",
+"1,100",
+"1,250",
+"1,406"
+],
+"answer": 3,
+"why": "Nearly 500 more than anyone else."
+},
+{
+"id": "mlb-016",
+"topic": "mlb",
+"q": "In what year did the Red Sox end their 86-year World Series drought?",
+"choices": [
+"2004",
+"2007",
+"1999",
+"2013"
+],
+"answer": 0,
+"why": "They swept the Cardinals."
+},
+{
+"id": "mlb-017",
+"topic": "mlb",
+"q": "The Red Sox came back from 0-3 in the 2004 ALCS against which team?",
+"choices": [
+"Cleveland Indians",
+"New York Yankees",
+"Anaheim Angels",
+"Oakland Athletics"
+],
+"answer": 1,
+"why": "The first 0-3 comeback in MLB postseason history."
+},
+{
+"id": "mlb-018",
+"topic": "mlb",
+"q": "The Cubs' 2016 World Series title was their first since which year?",
+"choices": [
+"1945",
+"1918",
+"1908",
+"1932"
+],
+"answer": 2,
+"why": "A 108-year wait."
+},
+{
+"id": "mlb-019",
+"topic": "mlb",
+"q": "Which team did the Cubs beat in the 2016 World Series?",
+"choices": [
+"Boston Red Sox",
+"Kansas City Royals",
+"Houston Astros",
+"Cleveland Indians"
+],
+"answer": 3,
+"why": "In seven games."
+},
+{
+"id": "mlb-020",
+"topic": "mlb",
+"q": "In what year was the first World Series played?",
+"choices": [
+"1903",
+"1876",
+"1910",
+"1920"
+],
+"answer": 0,
+"why": "Boston beat Pittsburgh."
+},
+{
+"id": "mlb-021",
+"topic": "mlb",
+"q": "Why was there no World Series in 1994?",
+"choices": [
+"A war",
+"A players' strike",
+"An earthquake",
+"A pandemic"
+],
+"answer": 1,
+"why": "The strike ended the season in August."
+},
+{
+"id": "mlb-022",
+"topic": "mlb",
+"q": "Don Larsen threw the only perfect game in World Series history in which year?",
+"choices": [
+"1961",
+"1947",
+"1956",
+"1977"
+],
+"answer": 2,
+"why": "For the Yankees against the Brooklyn Dodgers."
+},
+{
+"id": "mlb-023",
+"topic": "mlb",
+"q": "The 'Green Monster' is in which ballpark?",
+"choices": [
+"Wrigley Field",
+"Yankee Stadium",
+"Oracle Park",
+"Fenway Park"
+],
+"answer": 3,
+"why": "The tall left-field wall in Boston."
+},
+{
+"id": "mlb-024",
+"topic": "mlb",
+"q": "Which MLB ballpark opened in 1912?",
+"choices": [
+"Fenway Park",
+"Wrigley Field",
+"Dodger Stadium",
+"Yankee Stadium"
+],
+"answer": 0,
+"why": "Wrigley opened two years later, in 1914."
+},
+{
+"id": "mlb-025",
+"topic": "mlb",
+"q": "Which ballpark has ivy on its outfield walls?",
+"choices": [
+"Fenway Park",
+"Wrigley Field",
+"Busch Stadium",
+"PNC Park"
+],
+"answer": 1,
+"why": "Home of the Chicago Cubs."
+},
+{
+"id": "mlb-026",
+"topic": "mlb",
+"q": "In what year did the American League adopt the designated hitter?",
+"choices": [
+"1969",
+"1980",
+"1973",
+"1995"
+],
+"answer": 2,
+"why": "The National League followed in 2022."
+},
+{
+"id": "mlb-027",
+"topic": "mlb",
+"q": "In what year did both leagues start using the designated hitter?",
+"choices": [
+"2020",
+"2018",
+"2023",
+"2022"
+],
+"answer": 3,
+"why": "It became universal in 2022."
+},
+{
+"id": "mlb-028",
+"topic": "mlb",
+"q": "In what year did MLB introduce the pitch clock?",
+"choices": [
+"2023",
+"2020",
+"2021",
+"2024"
+],
+"answer": 0,
+"why": "Games got about 25 minutes shorter."
+},
+{
+"id": "mlb-029",
+"topic": "mlb",
+"q": "In 2004, Ichiro Suzuki set the single-season record for hits with how many?",
+"choices": [
+"257",
+"262",
+"240",
+"250"
+],
+"answer": 1,
+"why": "He broke George Sisler's 257 from 1920."
+},
+{
+"id": "mlb-030",
+"topic": "mlb",
+"q": "In 2001, Barry Bonds hit how many home runs, the single-season record?",
+"choices": [
+"70",
+"66",
+"73",
+"62"
+],
+"answer": 2,
+"why": "He passed Mark McGwire's 70."
+},
+{
+"id": "mlb-031",
+"topic": "mlb",
+"q": "In 2024, who became the first player with 50 home runs and 50 steals in a season?",
+"choices": [
+"Ronald Acuña Jr.",
+"Aaron Judge",
+"Mookie Betts",
+"Shohei Ohtani"
+],
+"answer": 3,
+"why": "Ohtani did it with the Dodgers."
+},
+{
+"id": "mlb-032",
+"topic": "mlb",
+"q": "Who hit the 'Shot Heard 'Round the World' in 1951?",
+"choices": [
+"Bobby Thomson",
+"Willie Mays",
+"Jackie Robinson",
+"Duke Snider"
+],
+"answer": 0,
+"why": "It won the pennant for the New York Giants."
+},
+{
+"id": "mlb-033",
+"topic": "mlb",
+"q": "Kirk Gibson's walk-off home run in the 1988 World Series was for which team?",
+"choices": [
+"Oakland Athletics",
+"Los Angeles Dodgers",
+"Detroit Tigers",
+"New York Mets"
+],
+"answer": 1,
+"why": "Game 1, against Oakland."
+},
+{
+"id": "mlb-034",
+"topic": "mlb",
+"q": "Bill Mazeroski's walk-off home run won the 1960 World Series for which team?",
+"choices": [
+"New York Yankees",
+"Cincinnati Reds",
+"Pittsburgh Pirates",
+"Milwaukee Braves"
+],
+"answer": 2,
+"why": "The first World Series to end on a home run."
+},
+{
+"id": "mlb-035",
+"topic": "mlb",
+"q": "Joe Carter's walk-off home run won the 1993 World Series for which team?",
+"choices": [
+"Philadelphia Phillies",
+"Atlanta Braves",
+"Minnesota Twins",
+"Toronto Blue Jays"
+],
+"answer": 3,
+"why": "Game 6 against the Phillies."
+},
+{
+"id": "mlb-036",
+"topic": "mlb",
+"q": "The Montreal Expos moved in 2005 and became which team?",
+"choices": [
+"Washington Nationals",
+"Miami Marlins",
+"Tampa Bay Rays",
+"Colorado Rockies"
+],
+"answer": 0,
+"why": "Baseball returned to Washington, D.C."
+},
+{
+"id": "mlb-037",
+"topic": "mlb",
+"q": "In what year did the Dodgers move from Brooklyn to Los Angeles?",
+"choices": [
+"1950",
+"1958",
+"1962",
+"1947"
+],
+"answer": 1,
+"why": "The Giants moved to San Francisco the same year."
+},
+{
+"id": "mlb-038",
+"topic": "mlb",
+"q": "Where is the Baseball Hall of Fame?",
+"choices": [
+"Canton, Ohio",
+"Boston, Massachusetts",
+"Cooperstown, New York",
+"Chicago, Illinois"
+],
+"answer": 2,
+"why": "It opened in 1939."
+},
+{
+"id": "mlb-039",
+"topic": "mlb",
+"q": "MLB's Rookie of the Year award is named after whom?",
+"choices": [
+"Babe Ruth",
+"Roberto Clemente",
+"Lou Gehrig",
+"Jackie Robinson"
+],
+"answer": 3,
+"why": "Robinson won the first one in 1947."
+},
+{
+"id": "mlb-040",
+"topic": "mlb",
+"q": "Which player was nicknamed 'Mr. October'?",
+"choices": [
+"Reggie Jackson",
+"Derek Jeter",
+"David Ortiz",
+"Babe Ruth"
+],
+"answer": 0,
+"why": "He hit three home runs in Game 6 of the 1977 World Series."
+},
+{
+"id": "nhl-001",
+"topic": "nhl",
+"q": "Which number is retired across the whole NHL for Wayne Gretzky?",
+"choices": [
+"66",
+"99",
+"9",
+"4"
+],
+"answer": 1,
+"why": "No NHL player can wear 99."
+},
+{
+"id": "nhl-002",
+"topic": "nhl",
+"q": "How many career points did Wayne Gretzky finish with?",
+"choices": [
+"1,887",
+"2,500",
+"2,857",
+"3,102"
+],
+"answer": 2,
+"why": "Goals plus assists, the NHL record."
+},
+{
+"id": "nhl-003",
+"topic": "nhl",
+"q": "Wayne Gretzky was traded to the Los Angeles Kings in 1988 from which team?",
+"choices": [
+"Calgary Flames",
+"Winnipeg Jets",
+"St. Louis Blues",
+"Edmonton Oilers"
+],
+"answer": 3,
+"why": "'The Trade' shocked Canada."
+},
+{
+"id": "nhl-004",
+"topic": "nhl",
+"q": "How many goals did Wayne Gretzky score in the 1981-82 season, the record?",
+"choices": [
+"92",
+"76",
+"87",
+"99"
+],
+"answer": 0,
+"why": "He also scored 50 in his first 39 games."
+},
+{
+"id": "nhl-005",
+"topic": "nhl",
+"q": "In 2025, who passed Wayne Gretzky's career goals record?",
+"choices": [
+"Sidney Crosby",
+"Alex Ovechkin",
+"Jaromir Jagr",
+"Brett Hull"
+],
+"answer": 1,
+"why": "Ovechkin scored goal 895 in April 2025."
+},
+{
+"id": "nhl-006",
+"topic": "nhl",
+"q": "In the 1980 'Miracle on Ice', the US Olympic team beat which country?",
+"choices": [
+"Finland",
+"Canada",
+"Soviet Union",
+"Sweden"
+],
+"answer": 2,
+"why": "College players beat the Soviet stars at Lake Placid."
+},
+{
+"id": "nhl-007",
+"topic": "nhl",
+"q": "Who is the Stanley Cup named after?",
+"choices": [
+"Stanley Mikita of the Chicago Blackhawks",
+"Stanley Kubrick",
+"Frank Stanley",
+"Lord Stanley of Preston"
+],
+"answer": 3,
+"why": "He was Canada's Governor General."
+},
+{
+"id": "nhl-008",
+"topic": "nhl",
+"q": "Which of these is NOT an 'Original Six' team?",
+"choices": [
+"Philadelphia Flyers",
+"Boston Bruins",
+"Montreal Canadiens",
+"Detroit Red Wings"
+],
+"answer": 0,
+"why": "The Flyers joined in the 1967 expansion."
+},
+{
+"id": "nhl-009",
+"topic": "nhl",
+"q": "Bobby Orr's famous flying goal won the 1970 Stanley Cup for which team?",
+"choices": [
+"Chicago Blackhawks",
+"Boston Bruins",
+"St. Louis Blues",
+"New York Rangers"
+],
+"answer": 1,
+"why": "He scored in overtime against St. Louis."
+},
+{
+"id": "nhl-010",
+"topic": "nhl",
+"q": "Mario Lemieux played his whole career with which team?",
+"choices": [
+"Montreal Canadiens",
+"Columbus Blue Jackets",
+"Pittsburgh Penguins",
+"New York Rangers"
+],
+"answer": 2,
+"why": "He also later became an owner."
+},
+{
+"id": "nhl-011",
+"topic": "nhl",
+"q": "Which player was called 'Mr. Hockey'?",
+"choices": [
+"Bobby Hull",
+"Maurice Richard",
+"Jean Beliveau",
+"Gordie Howe"
+],
+"answer": 3,
+"why": "He played pro hockey across six decades."
+},
+{
+"id": "nhl-012",
+"topic": "nhl",
+"q": "What is a 'Gordie Howe hat trick'?",
+"choices": [
+"A goal, an assist and a fight",
+"Three goals by one player in a single period",
+"Three assists in a game",
+"Three fights in a game"
+],
+"answer": 0,
+"why": "Named after Howe's tough style."
+},
+{
+"id": "nhl-013",
+"topic": "nhl",
+"q": "What does the Conn Smythe Trophy honor?",
+"choices": [
+"Regular-season MVP",
+"Playoff MVP",
+"Best goaltender",
+"Top rookie"
+],
+"answer": 1,
+"why": "It goes to the playoffs' most valuable player."
+},
+{
+"id": "nhl-014",
+"topic": "nhl",
+"q": "What does the Hart Trophy honor?",
+"choices": [
+"Most valuable player in the playoffs",
+"Best defenseman",
+"Regular-season MVP",
+"Most goals"
+],
+"answer": 2,
+"why": "The NHL's league MVP award."
+},
+{
+"id": "nhl-015",
+"topic": "nhl",
+"q": "What does the Vezina Trophy honor?",
+"choices": [
+"Best defenseman",
+"Top rookie",
+"Most points",
+"Best goaltender"
+],
+"answer": 3,
+"why": "Voted by the general managers."
+},
+{
+"id": "nhl-016",
+"topic": "nhl",
+"q": "What does the Norris Trophy honor?",
+"choices": [
+"Best defenseman",
+"Best goaltender",
+"Best coach",
+"Most assists"
+],
+"answer": 0,
+"why": "Named after James Norris."
+},
+{
+"id": "nhl-017",
+"topic": "nhl",
+"q": "What does the Calder Trophy honor?",
+"choices": [
+"Best goaltender",
+"Top rookie",
+"Most goals",
+"Playoff MVP"
+],
+"answer": 1,
+"why": "The NHL's rookie of the year."
+},
+{
+"id": "nhl-018",
+"topic": "nhl",
+"q": "What does the Art Ross Trophy honor?",
+"choices": [
+"Most goals",
+"Best defenseman",
+"Most points in the regular season",
+"Fewest penalty minutes in the regular season"
+],
+"answer": 2,
+"why": "The NHL scoring title."
+},
+{
+"id": "nhl-019",
+"topic": "nhl",
+"q": "What does the Rocket Richard Trophy honor?",
+"choices": [
+"Most points",
+"Most assists in the regular season",
+"Best goaltender",
+"Most goals in the regular season"
+],
+"answer": 3,
+"why": "Named after Maurice 'Rocket' Richard."
+},
+{
+"id": "nhl-020",
+"topic": "nhl",
+"q": "Who was the first NHL player to score 50 goals in 50 games?",
+"choices": [
+"Maurice Richard",
+"Wayne Gretzky",
+"Bobby Hull",
+"Mike Bossy"
+],
+"answer": 0,
+"why": "He did it in 1944-45."
+},
+{
+"id": "nhl-021",
+"topic": "nhl",
+"q": "Which team beat the Vegas Golden Knights in the 2018 Stanley Cup Final?",
+"choices": [
+"Pittsburgh Penguins",
+"Washington Capitals",
+"Tampa Bay Lightning",
+"Nashville Predators"
+],
+"answer": 1,
+"why": "Washington's first Cup."
+},
+{
+"id": "nhl-022",
+"topic": "nhl",
+"q": "In which season did the Vegas Golden Knights begin play?",
+"choices": [
+"2015-16",
+"2019-20",
+"2017-18",
+"2021-22"
+],
+"answer": 2,
+"why": "They reached the Final in year one."
+},
+{
+"id": "nhl-023",
+"topic": "nhl",
+"q": "In which season did the Seattle Kraken begin play?",
+"choices": [
+"2019-20",
+"2017-18",
+"2023-24",
+"2021-22"
+],
+"answer": 3,
+"why": "The NHL's 32nd team."
+},
+{
+"id": "nhl-024",
+"topic": "nhl",
+"q": "The Quebec Nordiques moved in 1995 and became which team?",
+"choices": [
+"Colorado Avalanche",
+"Arizona Coyotes",
+"Dallas Stars",
+"Carolina Hurricanes"
+],
+"answer": 0,
+"why": "Colorado won the Cup in its first season there."
+},
+{
+"id": "nhl-025",
+"topic": "nhl",
+"q": "The Hartford Whalers moved and became which team?",
+"choices": [
+"Colorado Avalanche",
+"Carolina Hurricanes",
+"Dallas Stars",
+"Nashville Predators"
+],
+"answer": 1,
+"why": "They moved to North Carolina in 1997."
+},
+{
+"id": "nhl-026",
+"topic": "nhl",
+"q": "The Minnesota North Stars moved to which city?",
+"choices": [
+"Phoenix",
+"Denver",
+"Dallas",
+"Nashville"
+],
+"answer": 2,
+"why": "They became the Dallas Stars in 1993."
+},
+{
+"id": "nhl-027",
+"topic": "nhl",
+"q": "The Atlanta Thrashers moved in 2011 to which city?",
+"choices": [
+"Quebec City",
+"Seattle",
+"Hamilton",
+"Winnipeg"
+],
+"answer": 3,
+"why": "They became the new Winnipeg Jets."
+},
+{
+"id": "nhl-028",
+"topic": "nhl",
+"q": "The original Winnipeg Jets moved in 1996 and became which team?",
+"choices": [
+"Phoenix Coyotes",
+"Colorado Avalanche",
+"Dallas Stars",
+"Carolina Hurricanes"
+],
+"answer": 0,
+"why": "They played in Arizona for years."
+},
+{
+"id": "nhl-029",
+"topic": "nhl",
+"q": "In hockey, when is icing called?",
+"choices": [
+"A defending player shoots the puck directly over the glass and out of the rink from his own zone",
+"The puck is shot from behind center past the other team's goal line untouched",
+"A goalie holds the puck too long",
+"Two players touch the puck at once"
+],
+"answer": 1,
+"why": "Play comes back for a faceoff in the offending team's end."
+},
+{
+"id": "nhl-030",
+"topic": "nhl",
+"q": "How long is regular-season overtime in the NHL, and how many skaters per side?",
+"choices": [
+"10 minutes, 5 on 5",
+"5 minutes, 4 on 4",
+"5 minutes, 3 on 3",
+"20 minutes, 5 on 5"
+],
+"answer": 2,
+"why": "Three-on-three overtime started in 2015-16."
+},
+{
+"id": "nhl-031",
+"topic": "nhl",
+"q": "What is the 'five-hole'?",
+"choices": [
+"The top corner of the net on the glove side",
+"The penalty box",
+"The space behind the net",
+"The gap between a goalie's legs"
+],
+"answer": 3,
+"why": "Shooters aim there to beat the goalie."
+},
+{
+"id": "nhl-032",
+"topic": "nhl",
+"q": "What is the machine that smooths the ice between periods commonly called?",
+"choices": [
+"A Zamboni",
+"A Snowcat",
+"A Rink Roller",
+"A Glazer"
+],
+"answer": 0,
+"why": "Named after inventor Frank Zamboni."
+},
+{
+"id": "nhl-033",
+"topic": "nhl",
+"q": "Patrick Roy won Stanley Cups in 1986 and 1993 with which team?",
+"choices": [
+"Colorado Avalanche",
+"Montreal Canadiens",
+"Quebec Nordiques",
+"Boston Bruins"
+],
+"answer": 1,
+"why": "He later won two more with Colorado."
+},
+{
+"id": "nhl-034",
+"topic": "nhl",
+"q": "Martin Brodeur set the career wins record for goalies with which team?",
+"choices": [
+"New York Islanders",
+"Philadelphia Flyers",
+"New Jersey Devils",
+"Montreal Canadiens"
+],
+"answer": 2,
+"why": "He won three Cups with New Jersey."
+},
+{
+"id": "nhl-035",
+"topic": "nhl",
+"q": "Sidney Crosby's 'Golden Goal' at the 2010 Olympics won gold for which country?",
+"choices": [
+"United States",
+"Sweden",
+"Russia",
+"Canada"
+],
+"answer": 3,
+"why": "He scored in overtime against the USA in Vancouver."
+},
+{
+"id": "nhl-036",
+"topic": "nhl",
+"q": "How long is an NHL rink?",
+"choices": [
+"200 feet",
+"180 feet",
+"220 feet",
+"250 feet"
+],
+"answer": 0,
+"why": "And 85 feet wide."
+},
+{
+"id": "nhl-037",
+"topic": "nhl",
+"q": "How big is an NHL goal opening?",
+"choices": [
+"8 feet wide, 4 feet tall",
+"6 feet wide, 4 feet tall",
+"6 feet wide, 6 feet tall",
+"5 feet wide, 4 feet tall"
+],
+"answer": 1,
+"why": "Small target, big goalies."
+},
+{
+"id": "nhl-038",
+"topic": "nhl",
+"q": "How wide is a hockey puck?",
+"choices": [
+"2 inches",
+"4 inches",
+"3 inches",
+"5 inches"
+],
+"answer": 2,
+"why": "One inch thick, three inches across."
+},
+{
+"id": "nhl-039",
+"topic": "nhl",
+"q": "Which team did Mark Messier captain to the 1994 Stanley Cup after guaranteeing a win in the semifinals?",
+"choices": [
+"Edmonton Oilers",
+"Vancouver Canucks",
+"New Jersey Devils",
+"New York Rangers"
+],
+"answer": 3,
+"why": "The Rangers' first Cup since 1940."
+},
+{
+"id": "nhl-040",
+"topic": "nhl",
+"q": "What is a power play?",
+"choices": [
+"When one team has more skaters because of a penalty",
+"A goal scored by the trailing team in the last minute of the third period",
+"A shot from the blue line",
+"A fight between captains"
+],
+"answer": 0,
+"why": "The team with more players is 'on the power play'."
+},
+{
+"id": "mcbb-001",
+"topic": "mcbb",
+"q": "From 2011 through 2026, how many teams were in the NCAA men's tournament field?",
+"choices": [
+"64",
+"68",
+"65",
+"72"
+],
+"answer": 1,
+"why": "Including the First Four games; it grows to 76 in 2027."
+},
+{
+"id": "mcbb-002",
+"topic": "mcbb",
+"q": "How many national titles did John Wooden win at UCLA?",
+"choices": [
+"7",
+"8",
+"10",
+"12"
+],
+"answer": 2,
+"why": "Between 1964 and 1975."
+},
+{
+"id": "mcbb-003",
+"topic": "mcbb",
+"q": "How many national titles in a row did UCLA win from 1967 to 1973?",
+"choices": [
+"5",
+"6",
+"8",
+"7"
+],
+"answer": 3,
+"why": "The longest run ever."
+},
+{
+"id": "mcbb-004",
+"topic": "mcbb",
+"q": "In what year was the first NCAA men's basketball tournament played?",
+"choices": [
+"1939",
+"1925",
+"1946",
+"1951"
+],
+"answer": 0,
+"why": "Eight teams played."
+},
+{
+"id": "mcbb-005",
+"topic": "mcbb",
+"q": "Which school won the first NCAA tournament?",
+"choices": [
+"Kansas",
+"Oregon",
+"Indiana",
+"Ohio State"
+],
+"answer": 1,
+"why": "Oregon beat Ohio State in 1939."
+},
+{
+"id": "mcbb-006",
+"topic": "mcbb",
+"q": "How many fouls does it take to foul out of a men's college game?",
+"choices": [
+"6",
+"4",
+"5",
+"7"
+],
+"answer": 2,
+"why": "One fewer than the NBA."
+},
+{
+"id": "mcbb-007",
+"topic": "mcbb",
+"q": "Since 2015-16, how long is the men's college shot clock?",
+"choices": [
+"35 seconds",
+"24 seconds",
+"45 seconds",
+"30 seconds"
+],
+"answer": 3,
+"why": "It was cut from 35 to 30."
+},
+{
+"id": "mcbb-008",
+"topic": "mcbb",
+"q": "How is a men's college game divided?",
+"choices": [
+"Two 20-minute halves",
+"Four 10-minute quarters",
+"Four 12-minute quarters",
+"Two 24-minute halves"
+],
+"answer": 0,
+"why": "Women's college games use quarters."
+},
+{
+"id": "mcbb-009",
+"topic": "mcbb",
+"q": "Who coached NC State's 1983 champions?",
+"choices": [
+"Dean Smith",
+"Jim Valvano",
+"Denny Crum",
+"Lou Carnesecca"
+],
+"answer": 1,
+"why": "'Don't give up, don't ever give up.'"
+},
+{
+"id": "mcbb-010",
+"topic": "mcbb",
+"q": "In 1985, Villanova upset which team in the title game?",
+"choices": [
+"Duke",
+"St. John's",
+"Georgetown",
+"Memphis State"
+],
+"answer": 2,
+"why": "Villanova shot about 79% from the field."
+},
+{
+"id": "mcbb-011",
+"topic": "mcbb",
+"q": "Christian Laettner's 1992 buzzer-beater against Kentucky was for which school?",
+"choices": [
+"North Carolina",
+"Indiana",
+"Michigan",
+"Duke"
+],
+"answer": 3,
+"why": "A full-court pass and a turnaround jumper."
+},
+{
+"id": "mcbb-012",
+"topic": "mcbb",
+"q": "Kris Jenkins' 2016 title-winning buzzer-beater was for which school?",
+"choices": [
+"Villanova",
+"North Carolina",
+"Kansas",
+"Gonzaga"
+],
+"answer": 0,
+"why": "Villanova beat North Carolina."
+},
+{
+"id": "mcbb-013",
+"topic": "mcbb",
+"q": "In 2018, which became the first 16 seed to beat a 1 seed?",
+"choices": [
+"Fairleigh Dickinson",
+"UMBC",
+"Harvard",
+"Coppin State"
+],
+"answer": 1,
+"why": "UMBC beat Virginia by 20."
+},
+{
+"id": "mcbb-014",
+"topic": "mcbb",
+"q": "Which team won the national title the year after losing to UMBC?",
+"choices": [
+"Duke",
+"Villanova",
+"Virginia",
+"Baylor"
+],
+"answer": 2,
+"why": "Virginia won in 2019."
+},
+{
+"id": "mcbb-015",
+"topic": "mcbb",
+"q": "Mike Krzyzewski coached which school?",
+"choices": [
+"North Carolina",
+"Kentucky",
+"Army only",
+"Duke"
+],
+"answer": 3,
+"why": "He retired in 2022 with five titles at Duke."
+},
+{
+"id": "mcbb-016",
+"topic": "mcbb",
+"q": "How many wins did Mike Krzyzewski finish his career with?",
+"choices": [
+"1,202",
+"1,098",
+"1,150",
+"1,301"
+],
+"answer": 0,
+"why": "The men's Division I record when he retired."
+},
+{
+"id": "mcbb-017",
+"topic": "mcbb",
+"q": "Which school went undefeated and won the 1976 national title?",
+"choices": [
+"UCLA",
+"Indiana",
+"Kentucky",
+"Marquette"
+],
+"answer": 1,
+"why": "Bob Knight's team went 32-0."
+},
+{
+"id": "mcbb-018",
+"topic": "mcbb",
+"q": "Michael Jordan hit the winning shot in the 1982 title game for which school?",
+"choices": [
+"Georgetown",
+"Duke",
+"North Carolina",
+"NC State"
+],
+"answer": 2,
+"why": "UNC beat Georgetown."
+},
+{
+"id": "mcbb-019",
+"topic": "mcbb",
+"q": "Bill Walton made 21 of 22 shots in the 1973 title game for which school?",
+"choices": [
+"Memphis State",
+"Indiana",
+"Marquette",
+"UCLA"
+],
+"answer": 3,
+"why": "UCLA beat Memphis State."
+},
+{
+"id": "mcbb-020",
+"topic": "mcbb",
+"q": "At UCLA, Kareem Abdul-Jabbar was known by what name?",
+"choices": [
+"Lew Alcindor",
+"Lew Alston",
+"Lewis Allen",
+"Leon Alcott"
+],
+"answer": 0,
+"why": "He changed his name in 1971."
+},
+{
+"id": "mcbb-021",
+"topic": "mcbb",
+"q": "Which school's 1980s teams were nicknamed 'Phi Slama Jama'?",
+"choices": [
+"Louisville",
+"Houston",
+"UNLV",
+"Georgetown"
+],
+"answer": 1,
+"why": "With Hakeem Olajuwon and Clyde Drexler."
+},
+{
+"id": "mcbb-022",
+"topic": "mcbb",
+"q": "Danny Manning led which school to the 1988 title?",
+"choices": [
+"Oklahoma",
+"Duke",
+"Kansas",
+"Arizona"
+],
+"answer": 2,
+"why": "'Danny and the Miracles.'"
+},
+{
+"id": "mcbb-023",
+"topic": "mcbb",
+"q": "Which school reached the title game in both 2010 and 2011 but lost both?",
+"choices": [
+"Gonzaga",
+"VCU",
+"Wichita State",
+"Butler"
+],
+"answer": 3,
+"why": "To Duke and then UConn."
+},
+{
+"id": "mcbb-024",
+"topic": "mcbb",
+"q": "Which school won back-to-back titles in 2023 and 2024?",
+"choices": [
+"UConn",
+"Florida",
+"Kansas",
+"Houston"
+],
+"answer": 0,
+"why": "The first repeat since Florida in 2006-07."
+},
+{
+"id": "mcbb-025",
+"topic": "mcbb",
+"q": "Which school plays at Cameron Indoor Stadium?",
+"choices": [
+"North Carolina",
+"Duke",
+"Wake Forest",
+"Georgetown"
+],
+"answer": 1,
+"why": "Home of the 'Cameron Crazies'."
+},
+{
+"id": "mcbb-026",
+"topic": "mcbb",
+"q": "Which school plays at Allen Fieldhouse?",
+"choices": [
+"Kentucky",
+"Indiana",
+"Kansas",
+"Iowa State"
+],
+"answer": 2,
+"why": "Named for coach Phog Allen."
+},
+{
+"id": "mcbb-027",
+"topic": "mcbb",
+"q": "Which school plays at Rupp Arena?",
+"choices": [
+"Louisville",
+"Tennessee",
+"Indiana",
+"Kentucky"
+],
+"answer": 3,
+"why": "Named for coach Adolph Rupp."
+},
+{
+"id": "mcbb-028",
+"topic": "mcbb",
+"q": "Dean Smith coached which school?",
+"choices": [
+"North Carolina",
+"Kansas",
+"Duke",
+"NC State"
+],
+"answer": 0,
+"why": "He coached the Tar Heels for 36 seasons."
+},
+{
+"id": "mcbb-029",
+"topic": "mcbb",
+"q": "James Naismith, basketball's inventor, was the first coach at which school?",
+"choices": [
+"Springfield",
+"Kansas",
+"Harvard",
+"Penn"
+],
+"answer": 1,
+"why": "Naismith coached Kansas from 1898."
+},
+{
+"id": "mcbb-030",
+"topic": "mcbb",
+"q": "What does 'one-and-done' mean in college basketball?",
+"choices": [
+"A team that loses its first tournament game",
+"A player who scores once",
+"Playing one college season before the NBA draft",
+"A one-game playoff between two teams tied for a conference title"
+],
+"answer": 2,
+"why": "Many top recruits leave after one year."
+},
+{
+"id": "mcbb-031",
+"topic": "mcbb",
+"q": "From 2011 through 2026, where were the First Four games played?",
+"choices": [
+"Indianapolis, Indiana",
+"Kansas City, Missouri",
+"Omaha, Nebraska",
+"Dayton, Ohio"
+],
+"answer": 3,
+"why": "At the University of Dayton Arena."
+},
+{
+"id": "mcbb-032",
+"topic": "mcbb",
+"q": "In 2022, Saint Peter's became the first 15 seed to reach which round?",
+"choices": [
+"The Elite Eight",
+"The Final Four",
+"The Sweet 16",
+"The title game"
+],
+"answer": 0,
+"why": "They beat Kentucky, Murray State and Purdue."
+},
+{
+"id": "mcbb-033",
+"topic": "mcbb",
+"q": "In 2013, Florida Gulf Coast became the first 15 seed to reach which round?",
+"choices": [
+"The Elite Eight",
+"The Sweet 16",
+"The Final Four",
+"The second round"
+],
+"answer": 1,
+"why": "They were called 'Dunk City'."
+},
+{
+"id": "mcbb-034",
+"topic": "mcbb",
+"q": "Into how many regions is the tournament bracket split?",
+"choices": [
+"2",
+"6",
+"4",
+"8"
+],
+"answer": 2,
+"why": "The four winners make the Final Four."
+},
+{
+"id": "mcbb-035",
+"topic": "mcbb",
+"q": "What is the day the tournament bracket is announced called?",
+"choices": [
+"Bracket Monday",
+"Seeding Saturday",
+"Madness Day",
+"Selection Sunday"
+],
+"answer": 3,
+"why": "The field is revealed on Sunday."
+},
+{
+"id": "mcbb-036",
+"topic": "mcbb",
+"q": "What does NIT stand for?",
+"choices": [
+"National Invitation Tournament",
+"National Intercollegiate Tournament",
+"NCAA Invitational Trophy",
+"New Inter-conference Tournament"
+],
+"answer": 0,
+"why": "Started in 1938, it's older than the NCAA tournament."
+},
+{
+"id": "mcbb-037",
+"topic": "mcbb",
+"q": "Since 2019-20, how far is the men's college three-point line?",
+"choices": [
+"20 feet 9 inches",
+"22 feet 1.75 inches",
+"19 feet 9 inches",
+"23 feet 9 inches"
+],
+"answer": 1,
+"why": "Moved back to the international distance."
+},
+{
+"id": "mcbb-038",
+"topic": "mcbb",
+"q": "Which award is college basketball's player of the year honor named after a UCLA coach?",
+"choices": [
+"The Naismith Award",
+"The Rupp Trophy",
+"The Wooden Award",
+"The Oscar Robertson Trophy"
+],
+"answer": 2,
+"why": "Named for John Wooden."
+},
+{
+"id": "mcbb-039",
+"topic": "mcbb",
+"q": "How many seeds are in each region of the tournament?",
+"choices": [
+"8",
+"12",
+"17",
+"16"
+],
+"answer": 3,
+"why": "Seeds 1 through 16."
+},
+{
+"id": "mcbb-040",
+"topic": "mcbb",
+"q": "What is the final weekend of the tournament called?",
+"choices": [
+"The Final Four",
+"The Big Dance",
+"The Elite Eight",
+"The Sweet 16"
+],
+"answer": 0,
+"why": "The four region winners meet."
+},
+{
+"id": "cbase-001",
+"topic": "cbase",
+"q": "In which city is the Men's College World Series played?",
+"choices": [
+"Williamsport, Pennsylvania",
+"Omaha, Nebraska",
+"Kansas City, Missouri",
+"Wichita, Kansas"
+],
+"answer": 1,
+"why": "Omaha has hosted it every year since 1950 (none was played in 2020)."
+},
+{
+"id": "cbase-002",
+"topic": "cbase",
+"q": "Before 2011, in which stadium was the College World Series played?",
+"choices": [
+"Wrigley Field",
+"Kauffman Stadium",
+"Rosenblatt Stadium",
+"Busch Stadium"
+],
+"answer": 2,
+"why": "Since 2011 it has been played at a new downtown ballpark."
+},
+{
+"id": "cbase-003",
+"topic": "cbase",
+"q": "Since which year has the College World Series been held in Omaha?",
+"choices": [
+"1947",
+"1960",
+"1975",
+"1950"
+],
+"answer": 3,
+"why": "Before that it was played in Kalamazoo and then Wichita."
+},
+{
+"id": "cbase-004",
+"topic": "cbase",
+"q": "In what year was the first Men's College World Series played?",
+"choices": [
+"1947",
+"1939",
+"1955",
+"1962"
+],
+"answer": 0,
+"why": "California won it."
+},
+{
+"id": "cbase-005",
+"topic": "cbase",
+"q": "Which school won the first College World Series in 1947?",
+"choices": [
+"USC",
+"California",
+"Texas",
+"Yale"
+],
+"answer": 1,
+"why": "Cal beat Yale; future President George H. W. Bush played for Yale."
+},
+{
+"id": "cbase-006",
+"topic": "cbase",
+"q": "USC won five straight titles from 1970 through which year?",
+"choices": [
+"1972",
+"1975",
+"1974",
+"1978"
+],
+"answer": 2,
+"why": "The longest title run in college baseball."
+},
+{
+"id": "cbase-007",
+"topic": "cbase",
+"q": "Who coached USC to 11 national titles?",
+"choices": [
+"Skip Bertman",
+"Augie Garrido",
+"Mike Martin",
+"Rod Dedeaux"
+],
+"answer": 3,
+"why": "He coached the Trojans from 1942 to 1986."
+},
+{
+"id": "cbase-008",
+"topic": "cbase",
+"q": "Who coached LSU to five national titles in the 1990s and 2000?",
+"choices": [
+"Skip Bertman",
+"Paul Mainieri",
+"Jay Johnson",
+"Ron Polk"
+],
+"answer": 0,
+"why": "1991, 1993, 1996, 1997 and 2000."
+},
+{
+"id": "cbase-009",
+"topic": "cbase",
+"q": "Warren Morris's walk-off home run won the 1996 title for which school?",
+"choices": [
+"Miami",
+"LSU",
+"Alabama",
+"Texas"
+],
+"answer": 1,
+"why": "A two-run homer against Miami."
+},
+{
+"id": "cbase-010",
+"topic": "cbase",
+"q": "Which coach won national titles at both Cal State Fullerton and Texas?",
+"choices": [
+"Rod Dedeaux",
+"Skip Bertman",
+"Augie Garrido",
+"Mike Fox"
+],
+"answer": 2,
+"why": "Three at Fullerton and two at Texas."
+},
+{
+"id": "cbase-011",
+"topic": "cbase",
+"q": "What does the Golden Spikes Award honor?",
+"choices": [
+"The best college coach",
+"The best fielder",
+"The best pitcher at the College World Series in Omaha",
+"The best amateur baseball player"
+],
+"answer": 3,
+"why": "Given by USA Baseball each year."
+},
+{
+"id": "cbase-012",
+"topic": "cbase",
+"q": "What does the Dick Howser Trophy honor?",
+"choices": [
+"College baseball's player of the year",
+"The best coach",
+"The Most Outstanding Player of the College World Series",
+"The best freshman"
+],
+"answer": 0,
+"why": "Named for former Florida State player and coach Dick Howser."
+},
+{
+"id": "cbase-013",
+"topic": "cbase",
+"q": "What kind of bats are used in NCAA baseball?",
+"choices": [
+"Wood bats only, the same as in the major leagues",
+"Metal bats meeting the BBCOR standard",
+"Any metal bat",
+"Composite softball bats"
+],
+"answer": 1,
+"why": "BBCOR rules make metal bats play closer to wood."
+},
+{
+"id": "cbase-014",
+"topic": "cbase",
+"q": "How many teams reach the Men's College World Series in Omaha?",
+"choices": [
+"4",
+"16",
+"8",
+"12"
+],
+"answer": 2,
+"why": "The winners of the eight super regionals."
+},
+{
+"id": "cbase-015",
+"topic": "cbase",
+"q": "How many teams are in the NCAA Division I baseball tournament?",
+"choices": [
+"68",
+"32",
+"48",
+"64"
+],
+"answer": 3,
+"why": "Split into 16 four-team regionals."
+},
+{
+"id": "cbase-016",
+"topic": "cbase",
+"q": "What format is a super regional?",
+"choices": [
+"Best of three",
+"Single game",
+"Best of five",
+"Double elimination"
+],
+"answer": 0,
+"why": "The winner goes to Omaha."
+},
+{
+"id": "cbase-017",
+"topic": "cbase",
+"q": "Since 2003, how has the College World Series champion been decided?",
+"choices": [
+"A single title game",
+"A best-of-three final",
+"A best-of-five final",
+"Round-robin points"
+],
+"answer": 1,
+"why": "Before 2003 it was one championship game."
+},
+{
+"id": "cbase-018",
+"topic": "cbase",
+"q": "How are the eight College World Series teams split before the finals?",
+"choices": [
+"One eight-team single-elimination bracket with reseeding",
+"Four two-team series",
+"Two four-team double-elimination brackets",
+"A round robin"
+],
+"answer": 2,
+"why": "Each bracket winner reaches the finals."
+},
+{
+"id": "cbase-019",
+"topic": "cbase",
+"q": "In 2016, which school won its first national title?",
+"choices": [
+"Arizona",
+"TCU",
+"Miami",
+"Coastal Carolina"
+],
+"answer": 3,
+"why": "They beat Arizona in the final."
+},
+{
+"id": "cbase-020",
+"topic": "cbase",
+"q": "Which school won national titles in 2014 and 2019?",
+"choices": [
+"Vanderbilt",
+"Virginia",
+"Florida",
+"Oregon State"
+],
+"answer": 0,
+"why": "Coached by Tim Corbin."
+},
+{
+"id": "cbase-021",
+"topic": "cbase",
+"q": "Which school won back-to-back titles in 2006 and 2007?",
+"choices": [
+"Texas",
+"Oregon State",
+"Rice",
+"South Carolina"
+],
+"answer": 1,
+"why": "Oregon State won again in 2018."
+},
+{
+"id": "cbase-022",
+"topic": "cbase",
+"q": "Which school won back-to-back titles in 2010 and 2011?",
+"choices": [
+"Florida",
+"Virginia",
+"South Carolina",
+"UCLA"
+],
+"answer": 2,
+"why": "Under coach Ray Tanner."
+},
+{
+"id": "cbase-023",
+"topic": "cbase",
+"q": "In 2021, which school won its first national title?",
+"choices": [
+"Ole Miss",
+"Vanderbilt",
+"Texas",
+"Mississippi State"
+],
+"answer": 3,
+"why": "They beat Vanderbilt in the final."
+},
+{
+"id": "cbase-024",
+"topic": "cbase",
+"q": "Which school won the 2022 national title?",
+"choices": [
+"Ole Miss",
+"Oklahoma",
+"Arkansas",
+"Notre Dame"
+],
+"answer": 0,
+"why": "Ole Miss swept Oklahoma in the finals."
+},
+{
+"id": "cbase-025",
+"topic": "cbase",
+"q": "Which pitcher was the 2023 College World Series Most Outstanding Player?",
+"choices": [
+"Dylan Crews",
+"Paul Skenes",
+"Chase Dollander",
+"Rhett Lowder"
+],
+"answer": 1,
+"why": "He pitched for champion LSU."
+},
+{
+"id": "cbase-026",
+"topic": "cbase",
+"q": "In 2024, which school won its first national title?",
+"choices": [
+"Texas A&M",
+"Florida State",
+"Tennessee",
+"Kentucky"
+],
+"answer": 2,
+"why": "Tennessee beat Texas A&M in the final."
+},
+{
+"id": "cbase-027",
+"topic": "cbase",
+"q": "Robin Ventura had a 58-game hitting streak for which school in 1987?",
+"choices": [
+"Arizona State",
+"Texas",
+"Miami",
+"Oklahoma State"
+],
+"answer": 3,
+"why": "The Division I record."
+},
+{
+"id": "cbase-028",
+"topic": "cbase",
+"q": "Which future MLB star won the 2008 Golden Spikes Award at Florida State?",
+"choices": [
+"Buster Posey",
+"Stephen Strasburg",
+"David Price",
+"Kris Bryant"
+],
+"answer": 0,
+"why": "Posey was a catcher for the Seminoles."
+},
+{
+"id": "cbase-029",
+"topic": "cbase",
+"q": "Stephen Strasburg pitched in college for which school?",
+"choices": [
+"USC",
+"San Diego State",
+"UCLA",
+"Arizona State"
+],
+"answer": 1,
+"why": "Coached by Tony Gwynn."
+},
+{
+"id": "cbase-030",
+"topic": "cbase",
+"q": "Bryce Harper won the 2010 Golden Spikes Award at which school?",
+"choices": [
+"University of Nevada, Las Vegas",
+"Arizona State",
+"College of Southern Nevada",
+"Oregon"
+],
+"answer": 2,
+"why": "He played one season of junior college ball."
+},
+{
+"id": "cbase-031",
+"topic": "cbase",
+"q": "Kris Bryant won the 2013 Golden Spikes Award at which school?",
+"choices": [
+"San Diego State",
+"Stanford",
+"Pepperdine",
+"San Diego"
+],
+"answer": 3,
+"why": "He hit 31 home runs that season."
+},
+{
+"id": "cbase-032",
+"topic": "cbase",
+"q": "David Price won the 2007 Golden Spikes Award pitching for which school?",
+"choices": [
+"Vanderbilt",
+"LSU",
+"Georgia Tech",
+"Tennessee"
+],
+"answer": 0,
+"why": "He went first overall in the 2007 draft."
+},
+{
+"id": "cbase-033",
+"topic": "cbase",
+"q": "Which Vanderbilt shortstop was the 2014 College World Series Most Outstanding Player?",
+"choices": [
+"Walker Buehler",
+"Dansby Swanson",
+"Carson Fulmer",
+"Tyler Beede"
+],
+"answer": 1,
+"why": "He went first overall in the 2015 draft."
+},
+{
+"id": "cbase-034",
+"topic": "cbase",
+"q": "Pete Incaviglia hit how many home runs in 1985, the NCAA single-season record?",
+"choices": [
+"36",
+"41",
+"48",
+"55"
+],
+"answer": 2,
+"why": "For Oklahoma State, in the old metal-bat era."
+},
+{
+"id": "cbase-035",
+"topic": "cbase",
+"q": "How many innings is a standard college baseball game?",
+"choices": [
+"7",
+"8",
+"6",
+"9"
+],
+"answer": 3,
+"why": "Same as MLB."
+},
+{
+"id": "cbase-036",
+"topic": "cbase",
+"q": "In which city were the first two College World Series played, in 1947 and 1948?",
+"choices": [
+"Kalamazoo, Michigan",
+"Omaha, Nebraska",
+"Wichita, Kansas",
+"Austin, Texas"
+],
+"answer": 0,
+"why": "It moved to Wichita in 1949 and Omaha in 1950."
+},
+{
+"id": "cbase-037",
+"topic": "cbase",
+"q": "Which school's teams are called the Titans and won titles in 1979, 1984, 1995 and 2004?",
+"choices": [
+"Long Beach State",
+"Cal State Fullerton",
+"UC Irvine",
+"Cal Poly"
+],
+"answer": 1,
+"why": "A Southern California power."
+},
+{
+"id": "cbase-038",
+"topic": "cbase",
+"q": "Which school won titles in 1982, 1985, 1999 and 2001?",
+"choices": [
+"Florida State",
+"Florida",
+"Miami",
+"Georgia Tech"
+],
+"answer": 2,
+"why": "The Hurricanes."
+},
+{
+"id": "cbase-039",
+"topic": "cbase",
+"q": "Which national award honors college baseball's top pitcher?",
+"choices": [
+"The Cy Young Award",
+"The Golden Glove",
+"The Johnny Bench Award for the top college catcher",
+"The National Pitcher of the Year Award"
+],
+"answer": 3,
+"why": "The Johnny Bench Award goes to the top catcher."
+},
+{
+"id": "cbase-040",
+"topic": "cbase",
+"q": "Who are college baseball players drafted by?",
+"choices": [
+"MLB teams in the MLB Draft",
+"NCAA conferences",
+"Minor-league owners",
+"The College World Series committee"
+],
+"answer": 0,
+"why": "Four-year college players are usually eligible after their junior year or at 21."
+}
+]
+}

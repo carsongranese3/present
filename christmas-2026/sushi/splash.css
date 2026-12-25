@@ -1,0 +1,50 @@
+/* Loading screen: shown by splash.js while the app opens, then faded out. */
+#splash { display: none; }
+.splash #splash { display: block; position: fixed; inset: 0; z-index: 1000; overflow: hidden; touch-action: none; background: #17352f; }
+.splash-out #splash { opacity: 0; transition: opacity 0.25s; }
+/* a dialog opens above everything, so the first-open tour waits unseen */
+.splash dialog, .splash dialog::backdrop { opacity: 0 !important; pointer-events: none; }
+#splash > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+@media (prefers-reduced-motion: no-preference) {
+  #splash .sp-m { transform-box: fill-box; transform-origin: center; animation-duration: .5s; animation-fill-mode: both; animation-timing-function: cubic-bezier(.2,.8,.3,1); }
+  #splash .sp-gr{animation:sp-lay .12s both}
+  #splash .sp-rg{animation-name:sp-ringin;animation-duration:.4s;animation-delay:.15s}
+  #splash .sp-ng{animation-name:sp-stamp;animation-duration:.32s;animation-delay:.58s;animation-timing-function:cubic-bezier(.5,0,.8,.5)}
+  #splash .sp-em{animation-name:sp-thump;animation-duration:.35s;animation-delay:.88s;animation-fill-mode:none}
+  @keyframes sp-lay{from{opacity:0}}
+  @keyframes sp-ringin{from{transform:scale(.6);opacity:0}}
+  @keyframes sp-stamp{0%{transform:translateY(-60px) scale(2.2) rotate(-9deg);opacity:0}35%{opacity:1}100%{transform:none}}
+  @keyframes sp-thump{25%{transform:scale(.95)}60%{transform:scale(1.02)}}
+  #splash .sp-x0 { animation-delay:0.050s }
+  #splash .sp-x1 { animation-delay:0.064s }
+  #splash .sp-x2 { animation-delay:0.078s }
+  #splash .sp-x3 { animation-delay:0.092s }
+  #splash .sp-x4 { animation-delay:0.106s }
+  #splash .sp-x5 { animation-delay:0.120s }
+  #splash .sp-x6 { animation-delay:0.134s }
+  #splash .sp-x7 { animation-delay:0.148s }
+  #splash .sp-x8 { animation-delay:0.162s }
+  #splash .sp-x9 { animation-delay:0.176s }
+  #splash .sp-x10 { animation-delay:0.190s }
+  #splash .sp-x11 { animation-delay:0.204s }
+  #splash .sp-x12 { animation-delay:0.218s }
+  #splash .sp-x13 { animation-delay:0.232s }
+  #splash .sp-x14 { animation-delay:0.246s }
+  #splash .sp-x15 { animation-delay:0.260s }
+  #splash .sp-x16 { animation-delay:0.274s }
+  #splash .sp-x17 { animation-delay:0.288s }
+  #splash .sp-x18 { animation-delay:0.302s }
+  #splash .sp-x19 { animation-delay:0.316s }
+  #splash .sp-x20 { animation-delay:0.330s }
+  #splash .sp-x21 { animation-delay:0.344s }
+  #splash .sp-x22 { animation-delay:0.358s }
+  #splash .sp-x23 { animation-delay:0.372s }
+  #splash .sp-x24 { animation-delay:0.386s }
+  #splash .sp-x25 { animation-delay:0.400s }
+  #splash .sp-x26 { animation-delay:0.414s }
+  #splash .sp-x27 { animation-delay:0.428s }
+  #splash .sp-x28 { animation-delay:0.442s }
+  #splash .sp-x29 { animation-delay:0.456s }
+  #splash .sp-x30 { animation-delay:0.470s }
+  #splash .sp-x31 { animation-delay:0.484s }
+}

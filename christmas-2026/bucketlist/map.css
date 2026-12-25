@@ -1,0 +1,4 @@
+/* Map core (map.js). Load after vendor/maplibre-gl.css. Give the container a size. */
+.map-drop { width: 2.75rem; height: 3.25rem; min-width: 0; min-height: 0; padding: 0; border: 0; background: none; cursor: grab; }
+.map-drop::before { content: ""; display: block; width: 2rem; height: 2rem; margin: 0 auto; border-radius: 50% 50% 50% 0; background: #C9304A; border: 3px solid #fff; box-shadow: 0 1px 4px rgb(0 0 0 / 0.5); rotate: -45deg; translate: 0 0.55rem; }
+.map-you { width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #1466E0; border: 3px solid #fff; box-shadow: 0 0 0 2px rgb(20 102 224 / 0.4); }

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' blob: data: https://a.espncdn.com; manifest-src 'self'; connect-src 'self' https://site.api.espn.com https://sports.core.api.espn.com https://generativelanguage.googleapis.com; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="My Teams">
+  <meta name="theme-color" content="#0B3BFF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1A3FC9" media="(prefers-color-scheme: dark)">
+  <title>My Teams</title>
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="theme.js"></script>
+  <link rel="preload" href="fonts/mona-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="splash.css">
+  <script src="splash.js"></script>
+</head>
+<body>
+  <!-- Loading screen: splash.css, splash.js -->
+  <div id="splash" aria-hidden="true"><svg viewBox="0 0 390 844"><path fill="#0B3BFF" d="M-800-200h1990v1244H-800z"/><path class="sp-m sp-v" d="M347-200H1300V1044H55z" fill="#07156B"/><g transform="translate(18 214) scale(.76)" fill="#fff"><path class="sp-m sp-b1" d="M128 132h112l-58 248H70z"/><path class="sp-m sp-b2" d="M286 132h112l-18 76H268z"/><path class="sp-m sp-b3" d="M258 252h112l-30 128H228z"/></g><text class="sp-m sp-nm sp-x0" x="195" y="594" text-anchor="middle" font-family="'Mona Sans',sans-serif" font-weight="800" font-style="italic" font-size="42" letter-spacing="-.8" fill="#fff">My Teams</text></svg></div>
+
+  <div id="fatal" class="fatal" role="alert" hidden>
+    <h1>Can't save here</h1>
+    <p>This app can't save data in this browser. Open it from its home-screen icon.</p>
+  </div>
+
+  <!-- Opened in a browser tab: install steps only. The app itself runs from the home screen. -->
+  <section id="install" class="install" hidden>
+    <img src="icon-180.png" alt="" width="96" height="96">
+    <h1>My Teams</h1>
+    <p>Add it to your home screen, then open it from there.</p>
+    <ol class="steps" id="steps-safari" hidden>
+      <li>In Safari, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow).</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>My Teams</strong> from your home screen.</li>
+    </ol>
+    <ol class="steps" id="steps-chrome" hidden>
+      <li>In Chrome, tap <strong>Share</strong> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M8 10H6.5A1.5 1.5 0 0 0 5 11.5v8A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5v-8a1.5 1.5 0 0 0-1.5-1.5H16"/></svg> (the square with an arrow) at the top right, in the address bar.</li>
+      <li>Scroll down, tap <strong>Add to Home Screen</strong>, then <strong>Add</strong>.</li>
+      <li>Open <strong>My Teams</strong> from your home screen.</li>
+    </ol>
+  </section>
+
+  <div id="banners">
+    <div id="cleared" class="banner" role="status" hidden>
+      <p>Your data may have been cleared by the phone.</p>
+      <button type="button" id="cleared-btn">Bring in a saved file</button>
+      <button type="button" data-dismiss aria-label="Dismiss data-cleared notice">Dismiss</button>
+    </div>
+    <div id="save-error" class="banner" role="alert" hidden>
+      <p>Couldn't save. Phone storage may be full; free up some space.</p>
+      <button type="button" data-dismiss aria-label="Dismiss save error">Dismiss</button>
+    </div>
+  </div>
+
+  <nav id="nav" aria-label="Main">
+    <button type="button" class="tab" id="nav-home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.500 2 11.200V21.500h7.500V15h5v6.500H22V11.200z"/></svg>Home</button>
+    <button type="button" class="tab" id="nav-scores" data-tab="scores"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 2.500h3V5h6V2.500h3V5h4v16.500H2V5h4zM5 10.500v8h14v-8z"/></svg>Scores</button>
+    <button type="button" class="tab ask" id="nav-ask" data-tab="ask" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5c1.300 7 4.500 10.200 11.500 11.500-7 1.300-10.200 4.500-11.500 11.500C10.700 16.500 7.500 13.300.5 12 7.500 10.700 10.700 7.500 12 .5z"/></svg>Ask</button>
+    <button type="button" class="tab" id="nav-standings" data-tab="standings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3.500h20v4.500H2zM2 10h14.500v4.500H2zM2 16.500h9v4.500H2z"/></svg>Standings</button>
+    <button type="button" class="tab" id="nav-trivia" data-tab="trivia"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M2 2.500h20v15.500h-7.500L9 22.500V18H2zM8.300 7.900l2 .9c.4-.9 1-1.300 1.800-1.300.9 0 1.500.5 1.500 1.200 0 .7-.4 1-1.200 1.600-1 .7-1.500 1.400-1.500 2.600h2.200c0-.7.3-1 1.100-1.600 1.100-.8 1.700-1.600 1.700-2.800 0-1.900-1.500-3.100-3.700-3.100-1.900 0-3.200.9-3.900 2.500zM10.700 13.700v2.200h2.400v-2.200z"/></svg>Trivia</button>
+  </nav>
+
+  <main id="app"></main>
+
+  <!-- Settings (design/settings.dc.html): one page, every control changes in place. -->
+  <section id="backup" class="settings" hidden>
+    <div class="settings-head">
+      <h1 id="backup-title" tabindex="-1">Settings</h1>
+      <button type="button" id="backup-close" class="set-quiet">Done</button>
+    </div>
+    <nav class="jump" aria-label="Jump to">
+      <a href="#set-look">Look</a>
+      <a href="#set-teams">Teams</a>
+      <a href="#set-gemini">Gemini</a>
+      <a href="#set-data">Your data</a>
+      <a href="#set-tour">Tour</a>
+      <a href="#set-about">About</a>
+    </nav>
+    <div class="settings-body">
+      <h2 id="set-look">Look</h2>
+      <div id="theme-box" class="set-seg" role="group" aria-label="Look"></div>
+
+      <h2 id="set-teams">Your teams</h2>
+      <div class="row"><button type="button" id="teams-btn">Change your teams</button></div>
+
+      <h2 id="set-gemini">Gemini helpers</h2>
+      <div id="ai-box"></div>
+
+      <h2 id="set-data">Your data</h2>
+
+      <p id="persist-warning" hidden>This phone may clear app data when storage is low. Save for a new phone now and then.</p>
+      <div class="row">
+        <button type="button" id="export-btn" class="primary">Save for a new phone</button>
+        <button type="button" id="share-backup-btn" class="primary" hidden>Share the file</button>
+        <button type="button" id="import-btn">Bring in</button>
+      </div>
+      <p id="backup-status" role="status"></p>
+      <h3>Undo a mistake</h3>
+      <p id="snapshot-empty" hidden>Nothing to undo yet.</p>
+      <ul id="snapshot-list" class="snaps"></ul>
+
+      <h2 id="set-tour">Tour</h2>
+      <div class="row"><button type="button" id="tour-again">Show the tour again</button></div>
+
+      <h2 id="set-about">About</h2>
+      <p>Data from ESPN. Not affiliated with ESPN or any league.</p>
+      <p id="storage-used" class="set-hint"></p>
+    </div>
+    <input type="file" id="import-input" accept=".json,application/json" hidden>
+  </section>
+
+
+  <dialog id="confirm" aria-labelledby="confirm-msg">
+    <form method="dialog">
+      <p id="confirm-msg"></p>
+      <button value="yes" id="confirm-yes" class="primary"></button>
+      <button value="no" id="confirm-no" autofocus></button>
+    </form>
+  </dialog>
+
+  <script src="shell.js"></script>
+  <script src="gemini.js"></script>
+  <script src="espn.js"></script>
+  <script src="sports.js"></script>
+  <script src="ai.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

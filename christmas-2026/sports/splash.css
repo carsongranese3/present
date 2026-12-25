@@ -1,0 +1,19 @@
+/* Loading screen: shown by splash.js while the app opens, then faded out. */
+#splash { display: none; }
+.splash #splash { display: block; position: fixed; inset: 0; z-index: 1000; overflow: hidden; touch-action: none; background: #0B3BFF; }
+.splash-out #splash { opacity: 0; transition: opacity 0.25s; }
+/* a dialog opens above everything, so the first-open tour waits unseen */
+.splash dialog, .splash dialog::backdrop { opacity: 0 !important; pointer-events: none; }
+#splash > svg { display: block; width: 100%; height: 100%; overflow: visible; }
+#splash .sp-x0 { font-stretch:125% }
+@media (prefers-reduced-motion: no-preference) {
+  #splash .sp-m { transform-box: fill-box; transform-origin: center; animation-duration: .5s; animation-fill-mode: both; animation-timing-function: cubic-bezier(.2,.8,.3,1); }
+  #splash .sp-v{animation-name:sp-cut;animation-duration:.38s}
+  #splash .sp-b1,#splash .sp-b2,#splash .sp-b3{animation-duration:.34s;animation-timing-function:cubic-bezier(.15,.9,.3,1)}
+  #splash .sp-b1{animation-name:sp-up;animation-delay:.22s}#splash .sp-b2{animation-name:sp-dn;animation-delay:.32s}#splash .sp-b3{animation-name:sp-up;animation-delay:.42s}
+  #splash .sp-nm{animation-name:sp-wipe;animation-duration:.32s;animation-delay:.62s}
+  @keyframes sp-cut{from{transform:translateX(400px)}}
+  @keyframes sp-up{from{transform:translate(-188px,800px)}}
+  @keyframes sp-dn{from{transform:translate(188px,-800px)}}
+  @keyframes sp-wipe{from{transform:translateX(-46px);opacity:0}}
+}
